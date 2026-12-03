@@ -380,6 +380,14 @@
 - **穿搭**：黑蓝练功服和银腰细带。衣装灵感：图鉴 `SPR-0200`。
 - **表情**：眼神锐利。
 
+### RIN-50-45 · 港口摇铃
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-d635ffd64b.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-d635ffd64b.png" width="380" alt="RIN-50-45 港口摇铃全身造型"></a>
+
+- **动作**：后脚支起，抬臂敲响铜铃。动作原创。
+- **穿搭**：茄紫羊羔领短袄和茶棕拽地裙。衣装灵感：图鉴 `AUT-0045`。
+- **表情**：轻咬嘴唇的期待。
+
 ### RIN-50-46 · 春天的器物
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png" width="380" alt="RIN-50-46 春天的器物全身造型"></a>
@@ -395,6 +403,22 @@
 - **动作**：短距离起跳，双手夹住飘走相纸。姿势灵感：图鉴 `full_single_P035`（斜角）。
 - **穿搭**：蓝灰机能马甲和折叠裙裤。衣装灵感：图鉴 `AUT-0212`。
 - **表情**：意料之外的吃惊。
+
+### RIN-50-48 · 面包出炉
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-8e7ee8b450.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-8e7ee8b450.png" width="380" alt="RIN-50-48 面包出炉全身造型"></a>
+
+- **动作**：蹲起半程，双手端一个烤盘。动作原创。
+- **穿搭**：深橘条纹围裙和栗白工作衫。衣装灵感：图鉴 `AUT-0028`。
+- **表情**：小有成就的得意。
+
+### RIN-50-49 · 末场谢幕
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-71586d3383.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-71586d3383.png" width="380" alt="RIN-50-49 末场谢幕全身造型"></a>
+
+- **动作**：跨步屈膝，收手向前小鞠躬。动作原创。
+- **穿搭**：深绿晚礼服与琥珀长垂饰。衣装灵感：图鉴 `SPR-0026`。
+- **表情**：眼角放松的感谢。
 
 ### RIN-50-50 · 风从画里来
 
