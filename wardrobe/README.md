@@ -350,10 +350,10 @@
 
 ### RIN-50-41 · 修一盏路灯
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-02efe2e386.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-02efe2e386.png" width="380" alt="RIN-50-41 修一盏路灯全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-337c106814.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-337c106814.png" width="380" alt="RIN-50-41 修一盏路灯全身造型"></a>
 
-- **动作**：仰身扳动旋钮。动作原创。
-- **穿搭**：蜜色厚帆布连身裤和蓝胶靴。衣装灵感：图鉴 `SPR-0069`。
+- **动作**：把人台的双臂上举和略转肩用于够路灯；双脚站稳，小幅仰头。 参考 PoseAtlas `full_sexy_P011`（斜角）。
+- **穿搭**：蜜色厚帆布连身裤和蓝胶靴。衣装灵感：`SPR-0069`。
 - **表情**：抿嘴用力。
 
 ### RIN-50-42 · 水面倒映
@@ -374,18 +374,18 @@
 
 ### RIN-50-44 · 耍一段彩带
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-e91f03bce3.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-e91f03bce3.png" width="380" alt="RIN-50-44 耍一段彩带全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-b9f73649f6.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-b9f73649f6.png" width="380" alt="RIN-50-44 耍一段彩带全身造型"></a>
 
-- **动作**：交叉步转髋并从侧面带出缎带。动作原创。
-- **穿搭**：黑蓝练功服和银腰细带。衣装灵感：图鉴 `SPR-0200`。
+- **动作**：借单脚承重和展开双臂的方向，把高抬腿降低为轻踢步，顺势甩开彩带。 参考 PoseAtlas `full_sexy_P012`（斜角）。
+- **穿搭**：黑蓝练功服和银腰细带。衣装灵感：`SPR-0200`。
 - **表情**：眼神锐利。
 
 ### RIN-50-45 · 港口摇铃
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-d635ffd64b.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-d635ffd64b.png" width="380" alt="RIN-50-45 港口摇铃全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-63db068fab.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-63db068fab.png" width="380" alt="RIN-50-45 港口摇铃全身造型"></a>
 
-- **动作**：后脚支起，抬臂敲响铜铃。动作原创。
-- **穿搭**：茄紫羊羔领短袄和茶棕拽地裙。衣装灵感：图鉴 `AUT-0045`。
+- **动作**：借抬肘和靠近面侧的前臂方向，将手提高拉铜铃，下身稳站。 参考 PoseAtlas `upper80v2_P021`（斜角）。
+- **穿搭**：茄紫羊羔领短袄和茶棕拽地裙。衣装灵感：`AUT-0045`。
 - **表情**：轻咬嘴唇的期待。
 
 ### RIN-50-46 · 春天的器物
@@ -406,18 +406,18 @@
 
 ### RIN-50-48 · 面包出炉
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-8e7ee8b450.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-8e7ee8b450.png" width="380" alt="RIN-50-48 面包出炉全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-1e1b6c3835.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-1e1b6c3835.png" width="380" alt="RIN-50-48 面包出炉全身造型"></a>
 
-- **动作**：蹲起半程，双手端一个烤盘。动作原创。
-- **穿搭**：深橘条纹围裙和栗白工作衫。衣装灵感：图鉴 `AUT-0028`。
+- **动作**：借半蹲胯膝重心，双膝保持自然间距，手换为双手端盘。 参考 PoseAtlas `full_sexy_P070`（斜角）。
+- **穿搭**：深橘条纹围裙和栗白工作衫。衣装灵感：`AUT-0028`。
 - **表情**：小有成就的得意。
 
 ### RIN-50-49 · 末场谢幕
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-71586d3383.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-71586d3383.png" width="380" alt="RIN-50-49 末场谢幕全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-bb5dffe6ca.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-bb5dffe6ca.png" width="380" alt="RIN-50-49 末场谢幕全身造型"></a>
 
-- **动作**：跨步屈膝，收手向前小鞠躬。动作原创。
-- **穿搭**：深绿晚礼服与琥珀长垂饰。衣装灵感：图鉴 `SPR-0026`。
+- **动作**：借全身前倾和手扶膝的动势，减小幅度改成谢幕鞠躬，双手落在裙面。 参考 PoseAtlas `full_sexy_P004`（斜角）。
+- **穿搭**：深绿晚礼服与琥珀长垂饰。衣装灵感：`SPR-0026`。
 - **表情**：眼角放松的感谢。
 
 ### RIN-50-50 · 风从画里来
