@@ -16,4 +16,6 @@
 
 **制作来源：**造型从 02 奶油针织版调整而来，按 Tim 的反馈换用轻纱开衫和短百褶裙；全身图沿用 v1.2 母图的面部身份。动画以定稿全身图为基准制作。初版的姿势、衣装与表情未使用 PoseAtlas；这是引入图鉴工作流以前的基线作品。
 
-这套已用于聊天形象。预览直链暂未发布。
+这套已用于聊天形象。
+
+[高清全身原图 · PNG（1254 × 1254）](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon.png) · [清边动作预览 · MP4（8.84 秒）](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon-motion.mp4)
