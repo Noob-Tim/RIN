@@ -358,18 +358,18 @@
 
 ### RIN-50-42 · 水面倒映
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-d2a9cc41ae.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-d2a9cc41ae.png" width="380" alt="RIN-50-42 水面倒映全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-2c575fec83.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-2c575fec83.png" width="380" alt="RIN-50-42 水面倒映全身造型"></a>
 
-- **动作**：蹲在池边一指触水。动作原创。
-- **穿搭**：象牙镂花上衣叠水绿宽松九分裤。衣装灵感：图鉴 `SPR-0145`。
+- **动作**：用单肘撑膝托腮的轮廓，一手指尖轻触水面。 参考 PoseAtlas `upper80v2_P040`（斜角）。
+- **穿搭**：象牙镂花上衣叠水绿宽松九分裤。衣装灵感：`SPR-0145`。
 - **表情**：温柔凝视。
 
 ### RIN-50-43 · 买错了票
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-c88f968271.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-c88f968271.png" width="380" alt="RIN-50-43 买错了票全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-090bd72cb5.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-090bd72cb5.png" width="380" alt="RIN-50-43 买错了票全身造型"></a>
 
-- **动作**：站着摊开双手缩肩。动作原创。
-- **穿搭**：果酱红格马甲和暖灰吊带裤。衣装灵感：图鉴 `AUT-0257`。
+- **动作**：一侧肩下沉并微前倾，一手持票、一手摊掌，别耸起双肩。 参考 PoseAtlas `upper80v2_P043`（斜角）。
+- **穿搭**：果酱红格马甲和暖灰吊带裤。衣装灵感：`AUT-0257`。
 - **表情**：尴尬偏嘴。
 
 ### RIN-50-44 · 耍一段彩带
@@ -390,10 +390,10 @@
 
 ### RIN-50-46 · 春天的器物
 
-<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png" width="380" alt="RIN-50-46 春天的器物全身造型"></a>
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-398f15a441.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-398f15a441.png" width="380" alt="RIN-50-46 春天的器物全身造型"></a>
 
-- **动作**：双膝垫布跪地摆放花器。动作原创。
-- **穿搭**：乳白叠领棉衣和槐绿色阔脚裙裤。衣装灵感：图鉴 `SUM-0241`。
+- **动作**：借单膝下跪的前后重心、一脚踏稳，将手从膝盖移到花器。 参考 PoseAtlas `full_sexy_P035`（斜角）。
+- **穿搭**：乳白叠领棉衣和槐绿色阔脚裙裤。衣装灵感：`SUM-0241`。
 - **表情**：沉静的浅笑。
 
 ### RIN-50-47 · 屋顶收相纸
