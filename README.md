@@ -127,6 +127,7 @@
 | [RIN-LIVE-48 · 面包出炉](wardrobe/realistic.md#rin-live-48--面包出炉) | 自然半蹲，双膝与肩同宽，借腿力托着烤盘站起、深橘条纹围裙和栗白工作衫、小有成就的得意 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-48-v1-cc85ffc08b.png) |
 | [RIN-LIVE-49 · 末场谢幕](wardrobe/realistic.md#rin-live-49--末场谢幕) | 谢幕时双手搭在锁骨附近，小幅向前倾身致谢、深绿晚礼服与琥珀长垂饰、眼角放松的感谢 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-49-v1-bbecdb5a8a.png) |
 | [RIN-LIVE-50 · 风从画里来](wardrobe/realistic.md#rin-live-50--风从画里来) | 伸展后在下巴两侧比双 V，前脚跨出，肩膀自然放松、象牙披风式短大衣和莓红丝质套裙、释然的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-50-v1-3842a16f7c.png) |
+| [真人风 051–075](wardrobe/realistic-051-075.md) | 真人风续集 | [全身预览](wardrobe/realistic-051-075.md) |
 
 ## 认得出 RIN
 
