@@ -87,8 +87,12 @@
 | [RIN-LIVE-08 · 玻璃展厅](wardrobe/realistic.md#rin-live-08--玻璃展厅) | 侧一步伸手指向玻璃展品，回头招呼人来看、浅银流线皮夹克和黑色骑行裤、认出熟人的露齿笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-08-v1-e7c8863ddb.png) |
 | [RIN-LIVE-09 · 纸灯祭](wardrobe/realistic.md#rin-live-09--纸灯祭) | 一手对镜比小小的心，另一手轻扶胸口，灯笼挂在旁边、青紫和风浴衣与乳白腰带、目光上扬的期待 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-09-v1-2924306181.png) |
 | [RIN-LIVE-10 · 风过防波堤](wardrobe/realistic.md#rin-live-10--风过防波堤) | 迎风抬手挡在额前，脚向前探出一步、奶白帆布水手服和深红帆船短裤、被风吹眯一只眼 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-10-v1-1fdc09b08e.png) |
+| [RIN-LIVE-11 · 棋局](wardrobe/realistic.md#rin-live-11--棋局) | 立在棋桌前抱臂，目光压低，正在盘算下一步、烟蓝不对称西服套装、笃定抿嘴 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-11-v1-e2b62cc5f9.png) |
 | [RIN-LIVE-12 · 雪站](wardrobe/realistic.md#rin-live-12--雪站) | 站在行李旁一手掩口打哈欠，另一臂向侧上伸展、奶白短羽绒、酒红围巾和长裙、绒边雪地靴、困得眼皮沉 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-12-v1-6606028fec.png) |
+| [RIN-LIVE-13 · 陶艺室](wardrobe/realistic.md#rin-live-13--陶艺室) | 单膝跪，一脚踏地，掌心托陶器，手肘支在抬起的腿上、原麻围裙与鼠尾草衬衫、怕碰坏的屏息 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-13-v1-9ebd82e70d.png) |
 | [RIN-LIVE-14 · 凌晨广播](wardrobe/realistic.md#rin-live-14--凌晨广播) | 食指轻抵唇提示安静，另一手在胸前按住耳机线、黑亮舞台马甲与金属腰封、半闭眼的陶醉 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-14-v1-85a9141a4b.png) |
+| [RIN-LIVE-15 · 邮局台阶](wardrobe/realistic.md#rin-live-15--邮局台阶) | 前倾以手背轻托腮，另一手把信压在邮筒沿上、朱砂短夹克与天青工字裙、一点不舍 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-15-v1-9e59c71488.png) |
+| [RIN-LIVE-16 · 露台修枝](wardrobe/realistic.md#rin-live-16--露台修枝) | 单膝弯曲降低重心，转肩单臂上伸去够枝条、靛蓝围裙裙与叶绿色长袜、小幅吐气的吃力 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-16-v1-7a669869e7.png) |
 | [RIN-LIVE-17 · 雨伞试验](wardrobe/realistic.md#rin-live-17--雨伞试验) | 双手抬过后脑整理兜帽，雨伞已挂在栏杆、透明雨衣叠砖红连体裤、黑色雨鞋、嘴角抽动的忍笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-17-v1-d92750177a.png) |
 | [RIN-LIVE-18 · 店门钥匙](wardrobe/realistic.md#rin-live-18--店门钥匙) | 两手藏在背后，一手握钥匙，站到门前再望向旁边、黑白拼色长裙与宽旧皮带、明显急切 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-18-v1-f8534317a4.png) |
 | [RIN-LIVE-19 · 打烊后](wardrobe/realistic.md#rin-live-19--打烊后) | 矮桌边正坐，双脚落地，一手撩开脸边的头发、梅子长细褶套裙与银鞋、劳累但放松 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-19-v1-584ba41fa0.png) |
@@ -101,13 +105,22 @@
 | [RIN-LIVE-26 · 花市收摊](wardrobe/realistic.md#rin-live-26--花市收摊) | 双掌从花束下方托起，微屈膝，提到腰上、奶油牛仔背带短裙与橘色长袖、惊觉花香的愉悦 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-26-v1-2472a4e3f2.png) |
 | [RIN-LIVE-27 · 午后跑信](wardrobe/realistic.md#rin-live-27--午后跑信) | 两手搭出半遮挡，从指缝里探看即将驶远的车、灰白校队棒球外套和凉感运动裙裤、夸张睁眼的紧迫 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-27-v1-52875443e7.png) |
 | [RIN-LIVE-28 · 再听一遍](wardrobe/realistic.md#rin-live-28--再听一遍) | 在高脚凳上腿自然垂下，双手合十像在拜托再放一遍、深紫法式裤装和橙绒领结、眉毛内端扬起的恳求 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-28-v1-8e84a886d2.png) |
+| [RIN-LIVE-29 · 漫天的虫鸣](wardrobe/realistic.md#rin-live-29--漫天的虫鸣) | 仰卧双膝弯起，一臂过头靠在露营垫边，另一臂贴身、青柠针织T与炭黑露营长裤、深呼吸闭眼平静 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-29-v1-9c4c9f9993.png) |
+| [RIN-LIVE-30 · 完赛余温](wardrobe/realistic.md#rin-live-30--完赛余温) | 道边坐下，一膝屈起，双手撑地，停下来歇息、朱红跑步背心与长运动打底、卸力时眉眼舒展 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-30-v1-ebaac28743.png) |
+| [RIN-LIVE-31 · 船柜找灯](wardrobe/realistic.md#rin-live-31--船柜找灯) | 沿柜边侧卧，上方手臂伸过头从低柜托出一盏小灯、海军衬衣、马甲、象牙色水手直筒裤、终于找到了的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-31-v1-e3f8748257.png) |
+| [RIN-LIVE-32 · 暖棚角落](wardrobe/realistic.md#rin-live-32--暖棚角落) | 跨过花箱前抬膝，一手轻扶膝侧、另一手扶窗框、紫灰长袖连衣裙搭高筒作业靴、担心脚会挂住 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-32-v1-7b42fc7724.png) |
+| [RIN-LIVE-33 · 排练入口](wardrobe/realistic.md#rin-live-33--排练入口) | 双手背在身后交握，上身探进门里，脚还在门外、银扣黑旗袍式中长外套与白靴、带一点恶作剧的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-33-v1-fdc596fc6d.png) |
+| [RIN-LIVE-34 · 书脊](wardrobe/realistic.md#rin-live-34--书脊) | 一侧肩下沉并往书柜斜前倾，顺手抽出一本书、酒红提花背心和燕麦百褶长裤、认真不服输 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-34-v1-279b8c879d.png) |
 | [RIN-LIVE-35 · 晚潮](wardrobe/realistic.md#rin-live-35--晚潮) | 髋折叠前屈，膝盖略弯，从低矮潮池边捡贝壳、泥蓝长袖亚麻连衣裙与草编鞋、鼻翼轻抬的嫌弃 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-35-v1-4d7fadd64b.png) |
 | [RIN-LIVE-36 · 调色台](wardrobe/realistic.md#rin-live-36--调色台) | 双手叉腰站在画架边，一手夹着画笔审视画面、靛青画家工装裤与芥末针织、审视作品，眉眼收紧 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-36-v1-98908a2fc5.png) |
 | [RIN-LIVE-37 · 山顶的风筝](wardrobe/realistic.md#rin-live-37--山顶的风筝) | 骨盆轻微侧移，脚步拉开，迎着风试探风筝线的力道、橙色轻量冲锋衣与沙色机能长裙、兴奋睁大眼喊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-37-v1-85c8814027.png) |
 | [RIN-LIVE-38 · 深夜礼服间](wardrobe/realistic.md#rin-live-38--深夜礼服间) | 一手扶腰，单膝向内收，试探新鞋站稳没有、墨绿紧领绸礼裤与黑短斗篷、觉得不合脚的微蹙 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-38-v1-806f2a3f79.png) |
 | [RIN-LIVE-39 · 交换糖果](wardrobe/realistic.md#rin-live-39--交换糖果) | 提袋在胸前，双手做爱心形状，微笑示意交换糖果、海盐蓝宽摆连衣裙和深红皮手套、露齿而害羞 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-39-v1-d02335956f.png) |
 | [RIN-LIVE-40 · 后台失焦](wardrobe/realistic.md#rin-live-40--后台失焦) | 后台斜坐，一条腿伸开，一侧前臂撑住台缘、玫红缎面衬衣和黑燕尾裙裤、若有所思的平脸 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-40-v1-5ef7046078.png) |
+| [RIN-LIVE-41 · 修一盏路灯](wardrobe/realistic.md#rin-live-41--修一盏路灯) | 两臂抬高呈圆弧，伸手转动头上小灯的把手、蜜色厚帆布连身裤和蓝胶靴、抿嘴用力 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-41-v1-c609e69e99.png) |
 | [RIN-LIVE-42 · 水面倒映](wardrobe/realistic.md#rin-live-42--水面倒映) | 蹲在池边、一侧手肘撑膝托腮，另一手伸向水面、象牙镂花上衣叠水绿宽松九分裤、温柔凝视 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-42-v1-8a3e90893c.png) |
+| [RIN-LIVE-43 · 买错了票](wardrobe/realistic.md#rin-live-43--买错了票) | 买错票后双掌贴脸，站姿微缩肩，露出为难的笑、果酱红格马甲和暖灰吊带裤、尴尬偏嘴 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-43-v1-eb9729c5d0.png) |
+| [RIN-LIVE-44 · 耍一段彩带](wardrobe/realistic.md#rin-live-44--耍一段彩带) | 借单腿受力与伸展方向改为低抬腿，另一臂甩出练习彩带、黑蓝练功服和银腰细带、眼神锐利 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-44-v1-e0f275e219.png) |
 | [RIN-LIVE-45 · 港口摇铃](wardrobe/realistic.md#rin-live-45--港口摇铃) | 敲过铃后举手朝同伴比个倒 V，后脚脚跟抬起、茄紫羊羔领短袄和茶棕拽地裙、轻咬嘴唇的期待 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-45-v1-262c4d2266.png) |
 | [RIN-LIVE-46 · 春天的器物](wardrobe/realistic.md#rin-live-46--春天的器物) | 跪姿侧向，一手撑低木台，另一手摆放花器、乳白叠领棉衣和槐绿色阔脚裙裤、沉静的浅笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-46-v1-2808bd15b0.png) |
 | [RIN-LIVE-47 · 屋顶收相纸](wardrobe/realistic.md#rin-live-47--屋顶收相纸) | 收好相纸后在头边举指做俏皮兔耳，刚落地双膝微屈、蓝灰机能马甲和折叠裙裤、意料之外的吃惊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-47-v1-7e7818f3e9.png) |
