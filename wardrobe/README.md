@@ -348,6 +348,14 @@
 - **穿搭**：玫红缎面衬衣和黑燕尾裙裤。衣装灵感：图鉴 `SUM-0066`。
 - **表情**：若有所思的平脸。
 
+### RIN-50-41 · 修一盏路灯
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-02efe2e386.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-41-v1-02efe2e386.png" width="380" alt="RIN-50-41 修一盏路灯全身造型"></a>
+
+- **动作**：仰身扳动旋钮。动作原创。
+- **穿搭**：蜜色厚帆布连身裤和蓝胶靴。衣装灵感：图鉴 `SPR-0069`。
+- **表情**：抿嘴用力。
+
 ### RIN-50-42 · 水面倒映
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-d2a9cc41ae.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-d2a9cc41ae.png" width="380" alt="RIN-50-42 水面倒映全身造型"></a>
@@ -356,6 +364,14 @@
 - **穿搭**：象牙镂花上衣叠水绿宽松九分裤。衣装灵感：图鉴 `SPR-0145`。
 - **表情**：温柔凝视。
 
+### RIN-50-43 · 买错了票
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-c88f968271.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-c88f968271.png" width="380" alt="RIN-50-43 买错了票全身造型"></a>
+
+- **动作**：站着摊开双手缩肩。动作原创。
+- **穿搭**：果酱红格马甲和暖灰吊带裤。衣装灵感：图鉴 `AUT-0257`。
+- **表情**：尴尬偏嘴。
+
 ### RIN-50-44 · 耍一段彩带
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-e91f03bce3.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-e91f03bce3.png" width="380" alt="RIN-50-44 耍一段彩带全身造型"></a>
@@ -363,6 +379,14 @@
 - **动作**：交叉步转髋并从侧面带出缎带。动作原创。
 - **穿搭**：黑蓝练功服和银腰细带。衣装灵感：图鉴 `SPR-0200`。
 - **表情**：眼神锐利。
+
+### RIN-50-46 · 春天的器物
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png" width="380" alt="RIN-50-46 春天的器物全身造型"></a>
+
+- **动作**：双膝垫布跪地摆放花器。动作原创。
+- **穿搭**：乳白叠领棉衣和槐绿色阔脚裙裤。衣装灵感：图鉴 `SUM-0241`。
+- **表情**：沉静的浅笑。
 
 ### RIN-50-47 · 屋顶收相纸
 
