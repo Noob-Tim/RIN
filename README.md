@@ -62,8 +62,11 @@
 | [RIN-50-42 · 水面倒映](wardrobe/README.md#rin-50-42--水面倒映) | 蹲在池边一指触水、象牙镂花上衣叠水绿宽松九分裤、温柔凝视 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-42-v1-d2a9cc41ae.png) |
 | [RIN-50-43 · 买错了票](wardrobe/README.md#rin-50-43--买错了票) | 站着摊开双手缩肩、果酱红格马甲和暖灰吊带裤、尴尬偏嘴 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-43-v1-c88f968271.png) |
 | [RIN-50-44 · 耍一段彩带](wardrobe/README.md#rin-50-44--耍一段彩带) | 交叉步转髋并从侧面带出缎带、黑蓝练功服和银腰细带、眼神锐利 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-44-v1-e91f03bce3.png) |
+| [RIN-50-45 · 港口摇铃](wardrobe/README.md#rin-50-45--港口摇铃) | 后脚支起，抬臂敲响铜铃、茄紫羊羔领短袄和茶棕拽地裙、轻咬嘴唇的期待 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-45-v1-d635ffd64b.png) |
 | [RIN-50-46 · 春天的器物](wardrobe/README.md#rin-50-46--春天的器物) | 双膝垫布跪地摆放花器、乳白叠领棉衣和槐绿色阔脚裙裤、沉静的浅笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-46-v1-eabf1dbadb.png) |
 | [RIN-50-47 · 屋顶收相纸](wardrobe/README.md#rin-50-47--屋顶收相纸) | 短距离起跳，双手夹住飘走相纸、蓝灰机能马甲和折叠裙裤、意料之外的吃惊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-47-v1-4a8bd24b34.png) |
+| [RIN-50-48 · 面包出炉](wardrobe/README.md#rin-50-48--面包出炉) | 蹲起半程，双手端一个烤盘、深橘条纹围裙和栗白工作衫、小有成就的得意 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-48-v1-8e7ee8b450.png) |
+| [RIN-50-49 · 末场谢幕](wardrobe/README.md#rin-50-49--末场谢幕) | 跨步屈膝，收手向前小鞠躬、深绿晚礼服与琥珀长垂饰、眼角放松的感谢 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-49-v1-71586d3383.png) |
 | [RIN-50-50 · 风从画里来](wardrobe/README.md#rin-50-50--风从画里来) | 前脚踏出，双臂向两边打开、象牙披风式短大衣和莓红丝质套裙、释然的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-50-v1-cbf82ffb3c.png) |
 
 [在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)
