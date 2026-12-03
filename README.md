@@ -54,6 +54,9 @@
 | [RIN-50-34 · 书脊](wardrobe/README.md#rin-50-34--书脊) | 单手向书柜上方伸够，另一手抱书、酒红提花背心和燕麦百褶长裤、认真不服输 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-34-v1-4c207cedc0.png) |
 | [RIN-50-35 · 晚潮](wardrobe/README.md#rin-50-35--晚潮) | 慢步侧摆海边捡贝壳、泥蓝长袖亚麻连衣裙与草编鞋、鼻翼轻抬的嫌弃 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png) |
 | [RIN-50-36 · 调色台](wardrobe/README.md#rin-50-36--调色台) | 站立叉腰一手握大画刷、靛青画家工装裤与芥末针织、审视作品，眉眼收紧 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-36-v1-2c9f47fce8.png) |
+| [RIN-50-37 · 山顶的风筝](wardrobe/README.md#rin-50-37--山顶的风筝) | 后仰双手拽线轮、橙色轻量冲锋衣与沙色机能长裙、兴奋睁大眼喊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-37-v1-ed10286ddd.png) |
+| [RIN-50-38 · 深夜礼服间](wardrobe/README.md#rin-50-38--深夜礼服间) | 向后勾一只脚试鞋、墨绿紧领绸礼裤与黑短斗篷、觉得不合脚的微蹙 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-38-v1-933f19a885.png) |
+| [RIN-50-39 · 交换糖果](wardrobe/README.md#rin-50-39--交换糖果) | 双手向前递掌心小纸袋、海盐蓝宽摆连衣裙和深红皮手套、露齿而害羞 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-39-v1-04810785fb.png) |
 | [RIN-50-40 · 后台失焦](wardrobe/README.md#rin-50-40--后台失焦) | 背靠幕布斜坐整理腕带、玫红缎面衬衣和黑燕尾裙裤、若有所思的平脸 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png) |
 | [RIN-50-47 · 屋顶收相纸](wardrobe/README.md#rin-50-47--屋顶收相纸) | 短距离起跳，双手夹住飘走相纸、蓝灰机能马甲和折叠裙裤、意料之外的吃惊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-47-v1-4a8bd24b34.png) |
 | [RIN-50-50 · 风从画里来](wardrobe/README.md#rin-50-50--风从画里来) | 前脚踏出，双臂向两边打开、象牙披风式短大衣和莓红丝质套裙、释然的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-50-v1-cbf82ffb3c.png) |
