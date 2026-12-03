@@ -316,6 +316,30 @@
 - **穿搭**：靛青画家工装裤与芥末针织。衣装灵感：图鉴 `AUT-0014`。
 - **表情**：审视作品，眉眼收紧。
 
+### RIN-50-37 · 山顶的风筝
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-37-v1-ed10286ddd.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-37-v1-ed10286ddd.png" width="380" alt="RIN-50-37 山顶的风筝全身造型"></a>
+
+- **动作**：后仰双手拽线轮。姿势灵感：图鉴 `full_single_P073`（斜角）。
+- **穿搭**：橙色轻量冲锋衣与沙色机能长裙。衣装灵感：图鉴 `SPR-0176`。
+- **表情**：兴奋睁大眼喊。
+
+### RIN-50-38 · 深夜礼服间
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-38-v1-933f19a885.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-38-v1-933f19a885.png" width="380" alt="RIN-50-38 深夜礼服间全身造型"></a>
+
+- **动作**：向后勾一只脚试鞋。姿势灵感：图鉴 `full_single_P024`（斜角）。
+- **穿搭**：墨绿紧领绸礼裤与黑短斗篷。衣装灵感：图鉴 `SPR-0069`。
+- **表情**：觉得不合脚的微蹙。
+
+### RIN-50-39 · 交换糖果
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-39-v1-04810785fb.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-39-v1-04810785fb.png" width="380" alt="RIN-50-39 交换糖果全身造型"></a>
+
+- **动作**：双手向前递掌心小纸袋。姿势灵感：图鉴 `full_single_P022`（斜角）。
+- **穿搭**：海盐蓝宽摆连衣裙和深红皮手套。衣装灵感：图鉴 `SUM-0164`。
+- **表情**：露齿而害羞。
+
 ### RIN-50-40 · 后台失焦
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png" width="380" alt="RIN-50-40 后台失焦全身造型"></a>
