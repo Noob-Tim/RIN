@@ -100,6 +100,14 @@
 - **穿搭**：青紫和风浴衣与乳白腰带。衣装灵感：图鉴 `SUM-0043`。
 - **表情**：目光上扬的期待。
 
+### RIN-50-10 · 风过防波堤
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-10-v1-1e83ab5aae.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-10-v1-1e83ab5aae.png" width="380" alt="RIN-50-10 风过防波堤全身造型"></a>
+
+- **动作**：抬手压帽沿一脚探前。姿势灵感：图鉴 `full_single_P020`（斜角）。
+- **穿搭**：奶白帆布水手服和深红帆船短裤。衣装灵感：图鉴 `SPR-0170`。
+- **表情**：被风吹眯一只眼。
+
 ### RIN-50-11 · 棋局
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png" width="380" alt="RIN-50-11 棋局全身造型"></a>
@@ -140,6 +148,14 @@
 - **穿搭**：朱砂短夹克与天青工字裙。衣装灵感：图鉴 `SPR-0005`。
 - **表情**：一点不舍。
 
+### RIN-50-16 · 露台修枝
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-16-v1-09a789a016.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-16-v1-09a789a016.png" width="380" alt="RIN-50-16 露台修枝全身造型"></a>
+
+- **动作**：踮脚剪高处枝条。姿势灵感：图鉴 `full_single_P019`（斜角）。
+- **穿搭**：靛蓝围裙裙与叶绿色长袜。衣装灵感：图鉴 `AUT-0008`。
+- **表情**：小幅吐气的吃力。
+
 ### RIN-50-17 · 雨伞试验
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png" width="380" alt="RIN-50-17 雨伞试验全身造型"></a>
@@ -164,6 +180,14 @@
 - **穿搭**：梅子长细褶套裙与银鞋。衣装灵感：图鉴 `WIN-0235`。
 - **表情**：劳累但放松。
 
+### RIN-50-20 · 临时鼓手
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-20-v1-6875c7de8d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-20-v1-6875c7de8d.png" width="380" alt="RIN-50-20 临时鼓手全身造型"></a>
+
+- **动作**：一步跨开双手抬鼓槌。姿势灵感：图鉴 `full_single_P018`（斜角）。
+- **穿搭**：亮蓝飞行短夹克与黑色工装连身裤。衣装灵感：图鉴 `AUT-0210`。
+- **表情**：忘我的张口欢呼。
+
 ### RIN-50-21 · 平衡木
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-21-v1-b76d345833.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-21-v1-b76d345833.png" width="380" alt="RIN-50-21 平衡木全身造型"></a>
@@ -179,6 +203,14 @@
 - **动作**：盘腿抱画板一手落笔。姿势灵感：图鉴 `full_single_P041`（斜角）。
 - **穿搭**：象牙印花工装裙与塔夫绸围巾。衣装灵感：图鉴 `WIN-0004`。
 - **表情**：盯着远处出神。
+
+### RIN-50-23 · 车站回信
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-23-v1-a38314d5f5.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-23-v1-a38314d5f5.png" width="380" alt="RIN-50-23 车站回信全身造型"></a>
+
+- **动作**：倚柱屈膝踩墙边读便笺。姿势灵感：图鉴 `full_single_P021`（斜角）。
+- **穿搭**：砖红长短错层开衫和青灰半裙。衣装灵感：图鉴 `AUT-0237`。
+- **表情**：忍不住的小梨涡式笑。
 
 ### RIN-50-24 · 陪鸽子
 
@@ -203,6 +235,14 @@
 - **动作**：弓步抱起纸包。姿势灵感：图鉴 `full_single_P070`（斜角）。
 - **穿搭**：奶油牛仔背带短裙与橘色长袖。衣装灵感：图鉴 `SPR-0246`。
 - **表情**：惊觉花香的愉悦。
+
+### RIN-50-27 · 午后跑信
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-27-v1-1ab72ebc50.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-27-v1-1ab72ebc50.png" width="380" alt="RIN-50-27 午后跑信全身造型"></a>
+
+- **动作**：跑步腾空时回手接信。姿势灵感：图鉴 `full_single_P024`（斜角）。
+- **穿搭**：灰白校队棒球外套和凉感运动裙裤。衣装灵感：图鉴 `SPR-0185`。
+- **表情**：夸张睁眼的紧迫。
 
 ### RIN-50-28 · 再听一遍
 
@@ -252,6 +292,14 @@
 - **穿搭**：银扣黑旗袍式中长外套与白靴。衣装灵感：图鉴 `WIN-0223`。
 - **表情**：带一点恶作剧的笑。
 
+### RIN-50-34 · 书脊
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-34-v1-4c207cedc0.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-34-v1-4c207cedc0.png" width="380" alt="RIN-50-34 书脊全身造型"></a>
+
+- **动作**：单手向书柜上方伸够，另一手抱书。姿势灵感：图鉴 `full_single_P026`（斜角）。
+- **穿搭**：酒红提花背心和燕麦百褶长裤。衣装灵感：图鉴 `WIN-0081`。
+- **表情**：认真不服输。
+
 ### RIN-50-35 · 晚潮
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png" width="380" alt="RIN-50-35 晚潮全身造型"></a>
@@ -275,6 +323,14 @@
 - **动作**：背靠幕布斜坐整理腕带。姿势灵感：图鉴 `full_single_P007`（斜角）。
 - **穿搭**：玫红缎面衬衣和黑燕尾裙裤。衣装灵感：图鉴 `SUM-0066`。
 - **表情**：若有所思的平脸。
+
+### RIN-50-47 · 屋顶收相纸
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-47-v1-4a8bd24b34.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-47-v1-4a8bd24b34.png" width="380" alt="RIN-50-47 屋顶收相纸全身造型"></a>
+
+- **动作**：短距离起跳，双手夹住飘走相纸。姿势灵感：图鉴 `full_single_P035`（斜角）。
+- **穿搭**：蓝灰机能马甲和折叠裙裤。衣装灵感：图鉴 `AUT-0212`。
+- **表情**：意料之外的吃惊。
 
 ### RIN-50-50 · 风从画里来
 
