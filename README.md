@@ -23,7 +23,13 @@
 | [RIN-50-03 · 礁石取景](wardrobe/README.md#rin-50-03--礁石取景) | 蹲下取景、苔绿短工装、专注 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-03-v1-1e9543daa6.png) |
 | [RIN-50-04 · 晨光练习](wardrobe/README.md#rin-50-04--晨光练习) | 踮脚双臂成 V、丁香运动连体衣配白色裹裙、舒展闭眼笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-04-v1-7b65f47c61.png) |
 | [RIN-50-05 · 旧唱片店](wardrobe/README.md#rin-50-05--旧唱片店) | 单膝跪下翻唱片、猩红灯芯绒套装、挑起一侧眉的怀疑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-05-v1-01bbbe3440.png) |
+| [RIN-50-06 · 夜班末车](wardrobe/README.md#rin-50-06--夜班末车) | 跨步上车一手搭扶杆、炭灰铁路风套裙与灼橙围巾、松一口气 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-06-v1-f46cff7747.png) |
 | [RIN-50-08 · 玻璃展厅](wardrobe/README.md#rin-50-08--玻璃展厅) | 边转身边挥手、浅银流线皮夹克和黑色骑行裤、认出熟人的露齿笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png) |
+| [RIN-50-11 · 棋局](wardrobe/README.md#rin-50-11--棋局) | 弓身越过桌角落子、烟蓝不对称西服套装、笃定抿嘴 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png) |
+| [RIN-50-12 · 雪站](wardrobe/README.md#rin-50-12--雪站) | 吃力拽动带轮旅行箱、极地短羽绒和绒面雪地靴、困得眼皮沉 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-12-v1-a2d0c3e856.png) |
+| [RIN-50-13 · 陶艺室](wardrobe/README.md#rin-50-13--陶艺室) | 跪坐双手托起新陶坯、原麻围裙与鼠尾草衬衫、怕碰坏的屏息 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-13-v1-22f408b295.png) |
+| [RIN-50-14 · 凌晨广播](wardrobe/README.md#rin-50-14--凌晨广播) | 单肘撑控台另一手戴耳机、黑亮舞台马甲与金属腰封、半闭眼的陶醉 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-14-v1-a8a626ea2d.png) |
+| [RIN-50-17 · 雨伞试验](wardrobe/README.md#rin-50-17--雨伞试验) | 一手旋伞一脚横滑、透明雨衣叠砖红连体裤、嘴角抽动的忍笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png) |
 
 [在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)
 

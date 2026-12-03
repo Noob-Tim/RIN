@@ -68,6 +68,14 @@
 - **穿搭**：猩红灯芯绒套装。衣装灵感：图鉴 `WIN-0046`。
 - **表情**：挑起一侧眉的怀疑。
 
+### RIN-50-06 · 夜班末车
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-06-v1-f46cff7747.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-06-v1-f46cff7747.png" width="380" alt="RIN-50-06 夜班末车全身造型"></a>
+
+- **动作**：跨步上车一手搭扶杆。姿势灵感：图鉴 `full_single_P024`（斜角）。
+- **穿搭**：炭灰铁路风套裙与灼橙围巾。衣装灵感：图鉴 `SPR-0183`。
+- **表情**：松一口气。
+
 ### RIN-50-08 · 玻璃展厅
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png" width="380" alt="RIN-50-08 玻璃展厅全身造型"></a>
@@ -75,3 +83,43 @@
 - **动作**：边转身边挥手。姿势灵感：图鉴 `full_single_P077`（斜角）。
 - **穿搭**：浅银流线皮夹克和黑色骑行裤。衣装灵感：图鉴 `AUT-0175`。
 - **表情**：认出熟人的露齿笑。
+
+### RIN-50-11 · 棋局
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png" width="380" alt="RIN-50-11 棋局全身造型"></a>
+
+- **动作**：弓身越过桌角落子。姿势灵感：图鉴 `full_single_P072`（斜角）。
+- **穿搭**：烟蓝不对称西服套装。衣装灵感：图鉴 `WIN-0235`。
+- **表情**：笃定抿嘴。
+
+### RIN-50-12 · 雪站
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-12-v1-a2d0c3e856.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-12-v1-a2d0c3e856.png" width="380" alt="RIN-50-12 雪站全身造型"></a>
+
+- **动作**：吃力拽动带轮旅行箱。姿势灵感：图鉴 `full_single_P075`（斜角）。
+- **穿搭**：极地短羽绒和绒面雪地靴。衣装灵感：图鉴 `WIN-0046`。
+- **表情**：困得眼皮沉。
+
+### RIN-50-13 · 陶艺室
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-13-v1-22f408b295.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-13-v1-22f408b295.png" width="380" alt="RIN-50-13 陶艺室全身造型"></a>
+
+- **动作**：跪坐双手托起新陶坯。姿势灵感：图鉴 `full_single_P031`（斜角）。
+- **穿搭**：原麻围裙与鼠尾草衬衫。衣装灵感：图鉴 `AUT-0071`。
+- **表情**：怕碰坏的屏息。
+
+### RIN-50-14 · 凌晨广播
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-14-v1-a8a626ea2d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-14-v1-a8a626ea2d.png" width="380" alt="RIN-50-14 凌晨广播全身造型"></a>
+
+- **动作**：单肘撑控台另一手戴耳机。姿势灵感：图鉴 `full_single_P069`（斜角）。
+- **穿搭**：黑亮舞台马甲与金属腰封。衣装灵感：图鉴 `AUT-0175`。
+- **表情**：半闭眼的陶醉。
+
+### RIN-50-17 · 雨伞试验
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png" width="380" alt="RIN-50-17 雨伞试验全身造型"></a>
+
+- **动作**：一手旋伞一脚横滑。姿势灵感：图鉴 `full_single_P025`（斜角）。
+- **穿搭**：透明雨衣叠砖红连体裤。衣装灵感：图鉴 `SPR-0248`。
+- **表情**：嘴角抽动的忍笑。
