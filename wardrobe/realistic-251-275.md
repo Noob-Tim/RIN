@@ -1,0 +1,19 @@
+# 真人风 RIN · 251–275
+
+[返回首页](../README.md#真人风-rin) · [真人风总目录](realistic.md)
+
+虚构成年角色的全身写实造型。点击照片查看图床原图。
+
+| 造型 | 特征 | 归档 |
+| --- | --- | --- |
+| RIN-LIVE-251 · 碎叶平台·倒数一刻 | 单膝跪，一脚踏地，掌心托陶器，手肘支在抬起的腿上；墨黑主调、压皱尼龙和软抓绒；收唇、放松眉心。动作 `full_sexy_P035`（斜角），衣装 `AUT-0203`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-251-v1-ad951fc8d1.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-251-v1-ad951fc8d1.png" width="150" alt="碎叶平台·倒数一刻 真人风全身预览"></a> |
+| RIN-LIVE-252 · 清风台地·第一束光 | 鼓后站开、双手在脸两边做小幅张爪欢呼，鼓槌放在鼓上；松石主调、压皱尼龙和软抓绒；眼里带笑，嘴唇轻合。动作 `upper80v2_P009`（斜角），衣装 `AUT-0158`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-252-v1-8178564de1.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-252-v1-8178564de1.png" width="150" alt="清风台地·第一束光 真人风全身预览"></a> |
+| RIN-LIVE-253 · 木桩旁·缓一步 | 仰卧双膝弯起，一臂过头靠在露营垫边，另一臂贴身；森林绿主调、压皱尼龙和软抓绒；目光放远，眉头松开。动作 `full_sexy_P059`（斜角），衣装 `AUT-0033`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-253-v1-5af14ffe42.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-253-v1-5af14ffe42.png" width="150" alt="木桩旁·缓一步 真人风全身预览"></a> |
+| RIN-LIVE-254 · 鸟鸣长椅·留下的回声 | 骨盆轻微侧移，脚步拉开，迎着风试探风筝线的力道；茶褐主调、压皱尼龙和软抓绒；微皱眉，稍显不解。动作 `full_sexy_P001`（斜角），衣装 `AUT-0153`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-254-v1-533f6ca947.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-254-v1-533f6ca947.png" width="150" alt="鸟鸣长椅·留下的回声 真人风全身预览"></a> |
+| RIN-LIVE-255 · 松香木屋·近处与远处 | 敲过铃后举手朝同伴比个倒 V，后脚脚跟抬起；黛绿主调、压皱尼龙和软抓绒；眼皮放松，嘴微张。动作 `upper80v2_P005`（斜角），衣装 `AUT-0021`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-255-v1-8048543c60.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-255-v1-8048543c60.png" width="150" alt="松香木屋·近处与远处 真人风全身预览"></a> |
+| RIN-LIVE-256 · 松下营地·忽然安静 | 侧坐时双手短暂托脸，惊讶地抬起下巴；蜂蜜主调、压皱尼龙和软抓绒；小幅度单边微笑。动作 `upper80v2_P020`（斜角），衣装 `AUT-0237`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-256-v1-832af4c959.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-256-v1-832af4c959.png" width="150" alt="松下营地·忽然安静 真人风全身预览"></a> |
+| RIN-LIVE-257 · 回头坡·转角来风 | 一手对镜比小小的心，另一手轻扶胸口，灯笼挂在旁边；深茄紫主调、压皱尼龙和软抓绒；不经意的露齿笑。动作 `upper80v2_P024`（斜角），衣装 `AUT-0244`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-257-v1-5985cd61e6.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-257-v1-5985cd61e6.png" width="150" alt="回头坡·转角来风 真人风全身预览"></a> |
+| RIN-LIVE-258 · 凸岩露台·窗外的温度 | 单膝弯曲降低重心，转肩单臂上伸去够枝条；烟蓝主调、压皱尼龙和软抓绒；垂眼抿嘴，像在思考。动作 `full_sexy_P039`（斜角），衣装 `AUT-0079`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-258-v1-3ba0959f17.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-258-v1-3ba0959f17.png" width="150" alt="凸岩露台·窗外的温度 真人风全身预览"></a> |
+| RIN-LIVE-259 · 苔石上·看不见的光 | 屈膝前倾，一手撑膝，一手把谷粒撒到矮墙上；珊瑚主调、压皱尼龙和软抓绒；嘴角放平，神情笃定。动作 `full_sexy_P004`（斜角），衣装 `AUT-0010`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-259-v1-823b94a42d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-259-v1-823b94a42d.png" width="150" alt="苔石上·看不见的光 真人风全身预览"></a> |
+| RIN-LIVE-265 · 松香木屋·趁没人 | 矮桌边正坐，双脚落地，一手撩开脸边的头发；雏菊黄主调、压皱尼龙和软抓绒；轻咬嘴唇的期待。动作 `full_sexy_P034`（斜角），衣装 `AUT-0206`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-265-v1-c05d30800c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-265-v1-c05d30800c.png" width="150" alt="松香木屋·趁没人 真人风全身预览"></a> |
+| RIN-LIVE-267 · 回头坡·坐稳 | 双手叉腰站在画架边，一手夹着画笔审视画面；米白主调、压皱尼龙和软抓绒；抿嘴憋笑。动作 `upper80v2_P036`（斜角），衣装 `AUT-0098`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-267-v1-33d943c6c0.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-267-v1-33d943c6c0.png" width="150" alt="回头坡·坐稳 真人风全身预览"></a> |
