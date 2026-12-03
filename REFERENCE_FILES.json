@@ -1,37 +1,11 @@
 {
   "character": "RIN",
   "version": "1.2",
-  "publication_status": "prepared_not_uploaded",
+  "publication_status": "published",
   "owner_github": "Noob-Tim",
-  "visibility_requested": "public",
   "license": "RIN rights reservation; no additional public use license; statutory and GitHub platform exceptions apply",
   "version_original_files": 75,
   "files": [
-    {
-      "path": ".gitignore",
-      "size_bytes": 40,
-      "sha256": "b721d4249f2e4229e22440682f215d58b56b5cbccc3640b74e8af1888400743f"
-    },
-    {
-      "path": "LICENSE.md",
-      "size_bytes": 8967,
-      "sha256": "485a1d538a1c990a3f7e77bd424500fd59b1f769e32550b1e3fadb975fcb744e"
-    },
-    {
-      "path": "NOTICE.md",
-      "size_bytes": 1984,
-      "sha256": "1e4636f3b62ea6e80960f725df2ebea99385e85d5204731a3223ea676b6b44d9"
-    },
-    {
-      "path": "README.md",
-      "size_bytes": 2883,
-      "sha256": "b9fe45a89decc073fbe357d010e28b01b055885b3edd578afafd7a938372cd47"
-    },
-    {
-      "path": "REFERENCE.md",
-      "size_bytes": 2077,
-      "sha256": "39c4e3592e0238f75eb273eee5fcc98041c53d098d5967a7111a337ad2cef177"
-    },
     {
       "path": "versions/v1.2/README.md",
       "size_bytes": 3170,
@@ -407,5 +381,6 @@
       "size_bytes": 2577300,
       "sha256": "17e6fd1b9f5ea033284607e2dd3ec4e57b44134b30d6f64145ff98d6e61f2d06"
     }
-  ]
+  ],
+  "scope": "Immutable v1.2 reference pack only; current repository docs are excluded"
 }
