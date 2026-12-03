@@ -79,9 +79,14 @@
 | --- | --- | --- |
 | [RIN-LIVE-01 · 雨后回眸](wardrobe/realistic.md#rin-live-01--雨后回眸) | 侧身转肩回望，前腿承重，另一脚轻点地面、灰青羊毛长大衣和墨色阔腿裤、单侧轻笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-01-v1-16bb5a7ef8.png) |
 | [RIN-LIVE-02 · 温室飞来的乐谱](wardrobe/realistic.md#rin-live-02--温室飞来的乐谱) | 侧坐时双手短暂托脸，惊讶地抬起下巴、淡黄针织马甲和藏蓝轻纱长裙、眉抬嘴微张的意外 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-02-v1-c355394861.png) |
+| [RIN-LIVE-03 · 礁石取景](wardrobe/realistic.md#rin-live-03--礁石取景) | 双手手指围出取景框，视线集中在框内、苔绿短工装夹克和奶油木匠裤、眉心轻拢的专注 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-03-v1-dbc1ed1a2a.png) |
 | [RIN-LIVE-04 · 晨光练习](wardrobe/realistic.md#rin-live-04--晨光练习) | 两脚自然站开，双臂举过头顶，轻轻转腰伸展、丁香运动连体衣配白色裹裙、舒展闭眼笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-04-v1-8efa84c2ee.png) |
+| [RIN-LIVE-06 · 夜班末车](wardrobe/realistic.md#rin-live-06--夜班末车) | 一手抚颈，另一手横过腰侧扶住挎包，上车时身体微转、炭灰铁路风套裙与灼橙围巾、松一口气 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-06-v1-3976562bc1.png) |
 | [RIN-LIVE-18 · 店门钥匙](wardrobe/realistic.md#rin-live-18--店门钥匙) | 两手藏在背后，一手握钥匙，站到门前再望向旁边、黑白拼色长裙与宽旧皮带、明显急切 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-18-v1-f8534317a4.png) |
+| [RIN-LIVE-21 · 平衡木](wardrobe/realistic.md#rin-live-21--平衡木) | 单脚支撑在平衡木上，另一脚向侧面抬起，两臂展开保持平衡、秋葵绿针织长坎肩和灯笼短裤、努力保持镇定 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-21-v1-556987aba2.png) |
 | [RIN-LIVE-22 · 湖边速写](wardrobe/realistic.md#rin-live-22--湖边速写) | 湖边侧坐，一手撑石面，另一手稳住画板、象牙印花工装裙与塔夫绸围巾、盯着远处出神 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-22-v1-8098a6b25f.png) |
+| [RIN-LIVE-35 · 晚潮](wardrobe/realistic.md#rin-live-35--晚潮) | 髋折叠前屈，膝盖略弯，从低矮潮池边捡贝壳、泥蓝长袖亚麻连衣裙与草编鞋、鼻翼轻抬的嫌弃 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-35-v1-4d7fadd64b.png) |
+| [RIN-LIVE-36 · 调色台](wardrobe/realistic.md#rin-live-36--调色台) | 双手叉腰站在画架边，一手夹着画笔审视画面、靛青画家工装裤与芥末针织、审视作品，眉眼收紧 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-36-v1-98908a2fc5.png) |
 | [RIN-LIVE-37 · 山顶的风筝](wardrobe/realistic.md#rin-live-37--山顶的风筝) | 骨盆轻微侧移，脚步拉开，迎着风试探风筝线的力道、橙色轻量冲锋衣与沙色机能长裙、兴奋睁大眼喊 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-37-v1-85c8814027.png) |
 | [RIN-LIVE-39 · 交换糖果](wardrobe/realistic.md#rin-live-39--交换糖果) | 提袋在胸前，双手做爱心形状，微笑示意交换糖果、海盐蓝宽摆连衣裙和深红皮手套、露齿而害羞 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-39-v1-d02335956f.png) |
 | [RIN-LIVE-42 · 水面倒映](wardrobe/realistic.md#rin-live-42--水面倒映) | 蹲在池边、一侧手肘撑膝托腮，另一手伸向水面、象牙镂花上衣叠水绿宽松九分裤、温柔凝视 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-42-v1-8a3e90893c.png) |
