@@ -4,6 +4,8 @@
 
 虚构成年角色 RIN 的真人风版本，不是实际人物。动作取自 PoseAtlas 的其他系列，不采用 full_single；衣装按真实可穿的材质和版型制作。点击图片查看图床原图。
 
+**续集分册**：[续集 051–075](realistic-051-075.md)
+
 ## RIN-LIVE-01 · 雨后回眸
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-01-v1-16bb5a7ef8.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-01-v1-16bb5a7ef8.png" width="380" alt="RIN-LIVE-01 雨后回眸真人风全身造型"></a>
