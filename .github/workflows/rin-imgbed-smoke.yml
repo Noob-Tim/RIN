@@ -1,0 +1,78 @@
+name: RIN image host smoke test
+on:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: rin-imgbed-smoke
+  cancel-in-progress: false
+
+jobs:
+  upload-test:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Upload a generated test PNG and verify anonymous access
+        shell: bash
+        env:
+          IMGBED_UPLOAD_TOKEN: ${{ secrets.IMGBED_UPLOAD_TOKEN }}
+        run: |
+          set -euo pipefail
+          umask 077
+          if [[ -z "${IMGBED_UPLOAD_TOKEN:-}" ]]; then
+            echo "::error::IMGBED_UPLOAD_TOKEN is missing."
+            exit 1
+          fi
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          printf 'Authorization: Bearer %s\n' "$IMGBED_UPLOAD_TOKEN" > "$tmp/auth"
+          unset IMGBED_UPLOAD_TOKEN
+          name="rin-smoke-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.png"
+          python3 - "$tmp/$name" <<'PY'
+          import struct, sys, zlib
+          from pathlib import Path
+
+          def chunk(kind, data):
+              return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+
+          raw = (b"\x00" + b"\xd7\x90\x9c" * 32) * 32
+          Path(sys.argv[1]).write_bytes(
+              b"\x89PNG\r\n\x1a\n"
+              + chunk(b"IHDR", struct.pack(">IIBBBBB", 32, 32, 8, 2, 0, 0, 0))
+              + chunk(b"IDAT", zlib.compress(raw))
+              + chunk(b"IEND", b"")
+          )
+          PY
+          status="$(curl --silent --show-error --proto '=https' --connect-timeout 10 --max-time 45 \
+            --output "$tmp/response.json" --write-out '%{http_code}' \
+            --header "@$tmp/auth" --form "file=@$tmp/$name;type=image/png" \
+            'https://img.9444444.xyz/upload?uploadFolder=rin%2F_smoke&uploadNameType=origin&serverCompress=false&autoRetry=false')"
+          rm -f "$tmp/auth"
+          if [[ "$status" != 2?? ]]; then
+            echo "::error::Image host returned HTTP $status. The response body is not printed."
+            exit 1
+          fi
+          link="$(python3 - "$tmp/response.json" "$name" <<'PY'
+          import json, sys
+          from urllib.parse import quote, urljoin, urlsplit
+          with open(sys.argv[1], encoding="utf-8") as fh:
+              val = json.load(fh)
+          if isinstance(val, list):
+              val = val[0] if len(val) == 1 else None
+          if not isinstance(val, dict) or not isinstance(val.get("src"), str):
+              raise SystemExit("Upload response did not contain a file path.")
+          url = urlsplit(urljoin("https://img.9444444.xyz/", val["src"]))
+          if (url.scheme, url.netloc) != ("https", "img.9444444.xyz") or url.query or url.fragment:
+              raise SystemExit("Upload response did not contain an unsigned link on the expected host.")
+          if not url.path.startswith("/file/") or url.path.rsplit("/", 1)[-1] != quote(sys.argv[2]):
+              raise SystemExit("Upload response contained an unexpected file path.")
+          print(url.geturl())
+          PY
+          )"
+          curl --fail --silent --show-error --proto '=https' --connect-timeout 10 --max-time 20 \
+            --output "$tmp/public.png" "$link"
+          if ! cmp -s "$tmp/$name" "$tmp/public.png"; then
+            echo "::error::Public download did not match the original PNG."
+            exit 1
+          fi
+          printf '## ImgBed smoke test\nAnonymous PNG download matches the uploaded bytes.\n\n%s\n' "$link" >> "$GITHUB_STEP_SUMMARY"
