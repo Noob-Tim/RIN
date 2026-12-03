@@ -26,6 +26,7 @@
 | [RIN-50-06 · 夜班末车](wardrobe/README.md#rin-50-06--夜班末车) | 跨步上车一手搭扶杆、炭灰铁路风套裙与灼橙围巾、松一口气 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-06-v1-f46cff7747.png) |
 | [RIN-50-07 · 街角咖啡](wardrobe/README.md#rin-50-07--街角咖啡) | 双手包住马克杯上身前倾、巧克力呢短斗篷和格纹裙裤、略羞，目光避开 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-07-v1-67c03ce67d.png) |
 | [RIN-50-08 · 玻璃展厅](wardrobe/README.md#rin-50-08--玻璃展厅) | 边转身边挥手、浅银流线皮夹克和黑色骑行裤、认出熟人的露齿笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png) |
+| [RIN-50-09 · 纸灯祭](wardrobe/README.md#rin-50-09--纸灯祭) | 侧步让灯笼过肩、青紫和风浴衣与乳白腰带、目光上扬的期待 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-09-v1-48381e847a.png) |
 | [RIN-50-11 · 棋局](wardrobe/README.md#rin-50-11--棋局) | 弓身越过桌角落子、烟蓝不对称西服套装、笃定抿嘴 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png) |
 | [RIN-50-12 · 雪站](wardrobe/README.md#rin-50-12--雪站) | 吃力拽动带轮旅行箱、极地短羽绒和绒面雪地靴、困得眼皮沉 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-12-v1-a2d0c3e856.png) |
 | [RIN-50-13 · 陶艺室](wardrobe/README.md#rin-50-13--陶艺室) | 跪坐双手托起新陶坯、原麻围裙与鼠尾草衬衫、怕碰坏的屏息 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-13-v1-22f408b295.png) |
@@ -34,13 +35,20 @@
 | [RIN-50-17 · 雨伞试验](wardrobe/README.md#rin-50-17--雨伞试验) | 一手旋伞一脚横滑、透明雨衣叠砖红连体裤、嘴角抽动的忍笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-17-v1-825dfed258.png) |
 | [RIN-50-18 · 店门钥匙](wardrobe/README.md#rin-50-18--店门钥匙) | 侧背身伸手转锁、黑白拼色长裙与宽旧皮带、明显急切 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-18-v1-1947185ee9.png) |
 | [RIN-50-19 · 打烊后](wardrobe/README.md#rin-50-19--打烊后) | 直坐矮桌边，摘下一只手套、梅子长细褶套裙与银鞋、劳累但放松 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-19-v1-8916a9a7cd.png) |
+| [RIN-50-21 · 平衡木](wardrobe/README.md#rin-50-21--平衡木) | 平举两臂单脚试探、秋葵绿针织长坎肩和灯笼短裤、努力保持镇定 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-21-v1-b76d345833.png) |
+| [RIN-50-22 · 湖边速写](wardrobe/README.md#rin-50-22--湖边速写) | 盘腿抱画板一手落笔、象牙印花工装裙与塔夫绸围巾、盯着远处出神 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-22-v1-6789eb4460.png) |
 | [RIN-50-24 · 陪鸽子](wardrobe/README.md#rin-50-24--陪鸽子) | 单腿后伸，弓身撒谷粒、湖蓝防风上衣搭浅褐七分裤、怕惊动它的柔和 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-24-v1-6921706c20.png) |
 | [RIN-50-25 · 舞室空场](wardrobe/README.md#rin-50-25--舞室空场) | 脚尖外旋，一臂过头一臂开侧、黑纱长裙和雾紫绕带针织衫、冷静自持 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-25-v1-50ada4d074.png) |
 | [RIN-50-26 · 花市收摊](wardrobe/README.md#rin-50-26--花市收摊) | 弓步抱起纸包、奶油牛仔背带短裙与橘色长袖、惊觉花香的愉悦 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-26-v1-2bfdb05d96.png) |
+| [RIN-50-28 · 再听一遍](wardrobe/README.md#rin-50-28--再听一遍) | 坐高脚凳，双脚前后悬起、深紫法式裤装和橙绒领结、眉毛内端扬起的恳求 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-28-v1-c93237997d.png) |
+| [RIN-50-29 · 漫天的虫鸣](wardrobe/README.md#rin-50-29--漫天的虫鸣) | 仰躺一膝弯曲在露营垫上、青柠针织T与炭黑露营长裤、深呼吸闭眼平静 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-29-v1-7d3c4915ed.png) |
 | [RIN-50-30 · 完赛余温](wardrobe/README.md#rin-50-30--完赛余温) | 一膝着地低头松开鞋带、朱红跑步背心与长运动打底、卸力时眉眼舒展 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-30-v1-dbf7717126.png) |
 | [RIN-50-31 · 船柜找灯](wardrobe/README.md#rin-50-31--船柜找灯) | 侧卧从低柜取迷你灯、海军衬衣、马甲、象牙色水手直筒裤、终于找到了的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-31-v1-41215578b3.png) |
 | [RIN-50-32 · 暖棚角落](wardrobe/README.md#rin-50-32--暖棚角落) | 抬膝跨过花箱、紫灰长袖连衣裙搭高筒作业靴、担心脚会挂住 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-32-v1-32b1e3982d.png) |
+| [RIN-50-33 · 排练入口](wardrobe/README.md#rin-50-33--排练入口) | 双手扶门框探身、银扣黑旗袍式中长外套与白靴、带一点恶作剧的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-33-v1-ad85b7f40c.png) |
+| [RIN-50-35 · 晚潮](wardrobe/README.md#rin-50-35--晚潮) | 慢步侧摆海边捡贝壳、泥蓝长袖亚麻连衣裙与草编鞋、鼻翼轻抬的嫌弃 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png) |
 | [RIN-50-36 · 调色台](wardrobe/README.md#rin-50-36--调色台) | 站立叉腰一手握大画刷、靛青画家工装裤与芥末针织、审视作品，眉眼收紧 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-36-v1-2c9f47fce8.png) |
+| [RIN-50-40 · 后台失焦](wardrobe/README.md#rin-50-40--后台失焦) | 背靠幕布斜坐整理腕带、玫红缎面衬衣和黑燕尾裙裤、若有所思的平脸 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png) |
 | [RIN-50-50 · 风从画里来](wardrobe/README.md#rin-50-50--风从画里来) | 前脚踏出，双臂向两边打开、象牙披风式短大衣和莓红丝质套裙、释然的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-50-v1-cbf82ffb3c.png) |
 
 [在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)

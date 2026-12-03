@@ -92,6 +92,14 @@
 - **穿搭**：浅银流线皮夹克和黑色骑行裤。衣装灵感：图鉴 `AUT-0175`。
 - **表情**：认出熟人的露齿笑。
 
+### RIN-50-09 · 纸灯祭
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-09-v1-48381e847a.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-09-v1-48381e847a.png" width="380" alt="RIN-50-09 纸灯祭全身造型"></a>
+
+- **动作**：侧步让灯笼过肩。姿势灵感：图鉴 `full_single_P026`（斜角）。
+- **穿搭**：青紫和风浴衣与乳白腰带。衣装灵感：图鉴 `SUM-0043`。
+- **表情**：目光上扬的期待。
+
 ### RIN-50-11 · 棋局
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-11-v1-a7a24e384c.png" width="380" alt="RIN-50-11 棋局全身造型"></a>
@@ -156,6 +164,22 @@
 - **穿搭**：梅子长细褶套裙与银鞋。衣装灵感：图鉴 `WIN-0235`。
 - **表情**：劳累但放松。
 
+### RIN-50-21 · 平衡木
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-21-v1-b76d345833.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-21-v1-b76d345833.png" width="380" alt="RIN-50-21 平衡木全身造型"></a>
+
+- **动作**：平举两臂单脚试探。姿势灵感：图鉴 `full_single_P029`（斜角）。
+- **穿搭**：秋葵绿针织长坎肩和灯笼短裤。衣装灵感：图鉴 `SPR-0045`。
+- **表情**：努力保持镇定。
+
+### RIN-50-22 · 湖边速写
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-22-v1-6789eb4460.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-22-v1-6789eb4460.png" width="380" alt="RIN-50-22 湖边速写全身造型"></a>
+
+- **动作**：盘腿抱画板一手落笔。姿势灵感：图鉴 `full_single_P041`（斜角）。
+- **穿搭**：象牙印花工装裙与塔夫绸围巾。衣装灵感：图鉴 `WIN-0004`。
+- **表情**：盯着远处出神。
+
 ### RIN-50-24 · 陪鸽子
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-24-v1-6921706c20.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-24-v1-6921706c20.png" width="380" alt="RIN-50-24 陪鸽子全身造型"></a>
@@ -179,6 +203,22 @@
 - **动作**：弓步抱起纸包。姿势灵感：图鉴 `full_single_P070`（斜角）。
 - **穿搭**：奶油牛仔背带短裙与橘色长袖。衣装灵感：图鉴 `SPR-0246`。
 - **表情**：惊觉花香的愉悦。
+
+### RIN-50-28 · 再听一遍
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-28-v1-c93237997d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-28-v1-c93237997d.png" width="380" alt="RIN-50-28 再听一遍全身造型"></a>
+
+- **动作**：坐高脚凳，双脚前后悬起。姿势灵感：图鉴 `full_single_P013`（斜角）。
+- **穿搭**：深紫法式裤装和橙绒领结。衣装灵感：图鉴 `SUM-0096`。
+- **表情**：眉毛内端扬起的恳求。
+
+### RIN-50-29 · 漫天的虫鸣
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-29-v1-7d3c4915ed.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-29-v1-7d3c4915ed.png" width="380" alt="RIN-50-29 漫天的虫鸣全身造型"></a>
+
+- **动作**：仰躺一膝弯曲在露营垫上。姿势灵感：图鉴 `full_single_P052`（斜角）。
+- **穿搭**：青柠针织T与炭黑露营长裤。衣装灵感：图鉴 `AUT-0017`。
+- **表情**：深呼吸闭眼平静。
 
 ### RIN-50-30 · 完赛余温
 
@@ -204,6 +244,22 @@
 - **穿搭**：紫灰长袖连衣裙搭高筒作业靴。衣装灵感：图鉴 `SUM-0086`。
 - **表情**：担心脚会挂住。
 
+### RIN-50-33 · 排练入口
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-33-v1-ad85b7f40c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-33-v1-ad85b7f40c.png" width="380" alt="RIN-50-33 排练入口全身造型"></a>
+
+- **动作**：双手扶门框探身。姿势灵感：图鉴 `full_single_P071`（斜角）。
+- **穿搭**：银扣黑旗袍式中长外套与白靴。衣装灵感：图鉴 `WIN-0223`。
+- **表情**：带一点恶作剧的笑。
+
+### RIN-50-35 · 晚潮
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-35-v1-b4de17de91.png" width="380" alt="RIN-50-35 晚潮全身造型"></a>
+
+- **动作**：慢步侧摆海边捡贝壳。姿势灵感：图鉴 `full_single_P068`（斜角）。
+- **穿搭**：泥蓝长袖亚麻连衣裙与草编鞋。衣装灵感：图鉴 `SUM-0086`。
+- **表情**：鼻翼轻抬的嫌弃。
+
 ### RIN-50-36 · 调色台
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-36-v1-2c9f47fce8.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-36-v1-2c9f47fce8.png" width="380" alt="RIN-50-36 调色台全身造型"></a>
@@ -211,6 +267,14 @@
 - **动作**：站立叉腰一手握大画刷。姿势灵感：图鉴 `full_single_P015`（斜角）。
 - **穿搭**：靛青画家工装裤与芥末针织。衣装灵感：图鉴 `AUT-0014`。
 - **表情**：审视作品，眉眼收紧。
+
+### RIN-50-40 · 后台失焦
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-40-v1-174cb64d6c.png" width="380" alt="RIN-50-40 后台失焦全身造型"></a>
+
+- **动作**：背靠幕布斜坐整理腕带。姿势灵感：图鉴 `full_single_P007`（斜角）。
+- **穿搭**：玫红缎面衬衣和黑燕尾裙裤。衣装灵感：图鉴 `SUM-0066`。
+- **表情**：若有所思的平脸。
 
 ### RIN-50-50 · 风从画里来
 
