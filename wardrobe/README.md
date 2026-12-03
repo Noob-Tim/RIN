@@ -4,6 +4,8 @@
 
 这里收录已定稿的造型。记录造型变化和参考来源；高清成图、动图与视频用图床链接，不把新图片塞进 Git 历史。未经核验的地址不会挂到归档里。
 
+[50 套造型企划](#50-套造型企划) · [02 奶油轻纱](#02--奶油轻纱)
+
 ## 02 · 奶油轻纱
 
 [![RIN 02 奶油轻纱，全身造型](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon.png)](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon.png)
@@ -21,3 +23,15 @@
 这套已用于聊天形象。
 
 [高清全身原图 · PNG（1254 × 1254）](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon.png) · [清边动作预览 · MP4（8.84 秒）](https://img.9444444.xyz/file/rin/02-cream-chiffon/rin-02-cream-chiffon-motion.mp4)
+
+## 50 套造型企划
+
+收录通过检查并完成图床发布的全身造型。每套更换动作、服装和表情，脸以 [RIN v1.2 标准母图](../versions/v1.2/RIN_母参考图.png) 为准。点击预览看原图。旧款「奶油轻纱」不计入本企划。
+
+### RIN-50-01 · 雨后回眸
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-01-v1-5cdde30f13.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-01-v1-5cdde30f13.png" width="380" alt="RIN-50-01 雨后回眸全身造型"></a>
+
+- **动作**：侧身站立，重心落在一条腿，肩胯错开后回头看。参考 [PoseAtlas](https://github.com/HRuiCcc/RuiC-PoseAtlas) `full_single_P017`（斜角）。
+- **穿搭**：灰青羊毛长大衣、米白罗纹高领、墨色阔腿长裤、黑短靴。参考图鉴 `AUT-0010` 的外套层次，重新设计版型与配色。
+- **表情**：眼睑放松，一侧嘴角轻抬。原创表情，不使用图鉴脸部。
