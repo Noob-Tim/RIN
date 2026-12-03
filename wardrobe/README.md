@@ -76,6 +76,14 @@
 - **穿搭**：炭灰铁路风套裙与灼橙围巾。衣装灵感：图鉴 `SPR-0183`。
 - **表情**：松一口气。
 
+### RIN-50-07 · 街角咖啡
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-07-v1-67c03ce67d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-07-v1-67c03ce67d.png" width="380" alt="RIN-50-07 街角咖啡全身造型"></a>
+
+- **动作**：双手包住马克杯上身前倾。姿势灵感：图鉴 `full_single_P071`（斜角）。
+- **穿搭**：巧克力呢短斗篷和格纹裙裤。衣装灵感：图鉴 `AUT-0028`。
+- **表情**：略羞，目光避开。
+
 ### RIN-50-08 · 玻璃展厅
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png" width="380" alt="RIN-50-08 玻璃展厅全身造型"></a>
@@ -123,3 +131,35 @@
 - **动作**：一手旋伞一脚横滑。姿势灵感：图鉴 `full_single_P025`（斜角）。
 - **穿搭**：透明雨衣叠砖红连体裤。衣装灵感：图鉴 `SPR-0248`。
 - **表情**：嘴角抽动的忍笑。
+
+### RIN-50-19 · 打烊后
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-19-v1-8916a9a7cd.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-19-v1-8916a9a7cd.png" width="380" alt="RIN-50-19 打烊后全身造型"></a>
+
+- **动作**：直坐矮桌边，摘下一只手套。姿势灵感：图鉴 `full_single_P045`（斜角）。
+- **穿搭**：梅子长细褶套裙与银鞋。衣装灵感：图鉴 `WIN-0235`。
+- **表情**：劳累但放松。
+
+### RIN-50-24 · 陪鸽子
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-24-v1-6921706c20.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-24-v1-6921706c20.png" width="380" alt="RIN-50-24 陪鸽子全身造型"></a>
+
+- **动作**：单腿后伸，弓身撒谷粒。姿势灵感：图鉴 `full_single_P072`（斜角）。
+- **穿搭**：湖蓝防风上衣搭浅褐七分裤。衣装灵感：图鉴 `SPR-0126`。
+- **表情**：怕惊动它的柔和。
+
+### RIN-50-25 · 舞室空场
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-25-v1-50ada4d074.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-25-v1-50ada4d074.png" width="380" alt="RIN-50-25 舞室空场全身造型"></a>
+
+- **动作**：脚尖外旋，一臂过头一臂开侧。姿势灵感：图鉴 `full_single_P040`（斜角）。
+- **穿搭**：黑纱长裙和雾紫绕带针织衫。衣装灵感：图鉴 `SPR-0210`。
+- **表情**：冷静自持。
+
+### RIN-50-32 · 暖棚角落
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-32-v1-32b1e3982d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-32-v1-32b1e3982d.png" width="380" alt="RIN-50-32 暖棚角落全身造型"></a>
+
+- **动作**：抬膝跨过花箱。姿势灵感：图鉴 `full_single_P005`（斜角）。
+- **穿搭**：紫灰长袖连衣裙搭高筒作业靴。衣装灵感：图鉴 `SUM-0086`。
+- **表情**：担心脚会挂住。
