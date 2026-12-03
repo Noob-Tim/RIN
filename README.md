@@ -71,6 +71,14 @@
 
 [在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)
 
+### 真人风 RIN
+
+[查看真人风全身预览](wardrobe/realistic.md)
+
+| 造型 | 特征 | 归档 |
+| --- | --- | --- |
+| [RIN-LIVE-01 · 雨后回眸](wardrobe/realistic.md#rin-live-01--雨后回眸) | 侧身站定回望、灰青羊毛长大衣和墨色阔腿裤、单侧轻笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-01-v1-7b8dc3e159.png) |
+
 ## 认得出 RIN
 
 **脸只认 [v1.2 标准母图](versions/v1.2/RIN_母参考图.png)。** 保留原五官比例、绯红杏眼，以及角色左眼下唯一的一颗痣（正面看在画面右侧）。衣服、发型、姿态和表情可以换。
