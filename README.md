@@ -21,6 +21,9 @@
 | [RIN-50-01 · 雨后回眸](wardrobe/README.md#rin-50-01--雨后回眸) | 侧身回头、灰青长大衣、嘴角轻扬 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-01-v1-5cdde30f13.png) |
 | [RIN-50-02 · 温室飞来的乐谱](wardrobe/README.md#rin-50-02--温室飞来的乐谱) | 侧坐扶颊、淡黄针织马甲、惊讶 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-02-v1-9046c574e3.png) |
 | [RIN-50-03 · 礁石取景](wardrobe/README.md#rin-50-03--礁石取景) | 蹲下取景、苔绿短工装、专注 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-03-v1-1e9543daa6.png) |
+| [RIN-50-04 · 晨光练习](wardrobe/README.md#rin-50-04--晨光练习) | 踮脚双臂成 V、丁香运动连体衣配白色裹裙、舒展闭眼笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-04-v1-7b65f47c61.png) |
+| [RIN-50-05 · 旧唱片店](wardrobe/README.md#rin-50-05--旧唱片店) | 单膝跪下翻唱片、猩红灯芯绒套装、挑起一侧眉的怀疑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-05-v1-01bbbe3440.png) |
+| [RIN-50-08 · 玻璃展厅](wardrobe/README.md#rin-50-08--玻璃展厅) | 边转身边挥手、浅银流线皮夹克和黑色骑行裤、认出熟人的露齿笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png) |
 
 [在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)
 
