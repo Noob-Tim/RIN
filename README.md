@@ -18,15 +18,11 @@
 | 造型 | 特征 | 归档 |
 | --- | --- | --- |
 | [02 · 奶油轻纱](wardrobe/README.md#02--奶油轻纱) | 及肩粉发、雪纺开衫、摩卡短百褶裙 | [高清原图和动态预览](wardrobe/README.md#02--奶油轻纱) |
+| [RIN-50-01 · 雨后回眸](wardrobe/README.md#rin-50-01--雨后回眸) | 侧身回头、灰青长大衣、嘴角轻扬 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-01-v1-5cdde30f13.png) |
+| [RIN-50-02 · 温室飞来的乐谱](wardrobe/README.md#rin-50-02--温室飞来的乐谱) | 侧坐扶颊、淡黄针织马甲、惊讶 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-02-v1-9046c574e3.png) |
+| [RIN-50-03 · 礁石取景](wardrobe/README.md#rin-50-03--礁石取景) | 蹲下取景、苔绿短工装、专注 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-03-v1-1e9543daa6.png) |
 
-
-[**进入 50 套造型企划，查看全部已上架造型**](wardrobe/README.md#50-套造型企划)
-
-<p>
-  <a href="wardrobe/README.md#rin-50-01--雨后回眸"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-01-v1-5cdde30f13.png" width="160" alt="雨后回眸"></a>
-  <a href="wardrobe/README.md#rin-50-02--温室飞来的乐谱"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-02-v1-9046c574e3.png" width="160" alt="温室飞来的乐谱"></a>
-  <a href="wardrobe/README.md#rin-50-03--礁石取景"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-03-v1-1e9543daa6.png" width="160" alt="礁石取景"></a>
-</p>
+[在梳妆柜查看全身预览和参考记录](wardrobe/README.md#50-套造型企划)
 
 ## 认得出 RIN
 
