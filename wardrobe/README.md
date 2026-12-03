@@ -51,3 +51,27 @@
 - **动作**：礁石上深蹲，一手扶岩保持平衡，另一手握便携相机。参考图鉴 `full_single_P062`（斜角）。
 - **穿搭**：苔绿短工装夹克叠燕麦色连帽针织衫，配奶油木匠裤与棕红系带靴。借鉴图鉴 `SPR-0248` 的短夹克与连帽叠穿。
 - **表情**：目光集中，眉心稍拢，嘴唇收紧。
+
+### RIN-50-04 · 晨光练习
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-04-v1-7b65f47c61.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-04-v1-7b65f47c61.png" width="380" alt="RIN-50-04 晨光练习全身造型"></a>
+
+- **动作**：踮脚双臂成 V。姿势灵感：图鉴 `full_single_P030`（斜角）。
+- **穿搭**：丁香运动连体衣配白色裹裙。衣装灵感：图鉴 `SPR-0004`。
+- **表情**：舒展闭眼笑。
+
+### RIN-50-05 · 旧唱片店
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-05-v1-01bbbe3440.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-05-v1-01bbbe3440.png" width="380" alt="RIN-50-05 旧唱片店全身造型"></a>
+
+- **动作**：单膝跪下翻唱片。姿势灵感：图鉴 `full_single_P033`（斜角）。
+- **穿搭**：猩红灯芯绒套装。衣装灵感：图鉴 `WIN-0046`。
+- **表情**：挑起一侧眉的怀疑。
+
+### RIN-50-08 · 玻璃展厅
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-50/rin-50-08-v1-3b7fa127aa.png" width="380" alt="RIN-50-08 玻璃展厅全身造型"></a>
+
+- **动作**：边转身边挥手。姿势灵感：图鉴 `full_single_P077`（斜角）。
+- **穿搭**：浅银流线皮夹克和黑色骑行裤。衣装灵感：图鉴 `AUT-0175`。
+- **表情**：认出熟人的露齿笑。
