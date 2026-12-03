@@ -129,6 +129,7 @@
 | [RIN-LIVE-50 · 风从画里来](wardrobe/realistic.md#rin-live-50--风从画里来) | 伸展后在下巴两侧比双 V，前脚跨出，肩膀自然放松、象牙披风式短大衣和莓红丝质套裙、释然的笑 | [高清原图](https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-50-v1-3842a16f7c.png) |
 | [真人风 051–075](wardrobe/realistic-051-075.md) | 真人风续集 | [全身预览](wardrobe/realistic-051-075.md) |
 | [真人风 076–100](wardrobe/realistic-076-100.md) | 真人风续集 | [全身预览](wardrobe/realistic-076-100.md) |
+| [真人风 101–125](wardrobe/realistic-101-125.md) | 真人风续集 | [全身预览](wardrobe/realistic-101-125.md) |
 
 ## 认得出 RIN
 
