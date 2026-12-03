@@ -84,6 +84,14 @@
 - **穿搭**：奶白帆布水手服和深红帆船短裤。衣装灵感：PoseAtlas `SPR-0170`；按真实布料重做。
 - **表情**：被风吹眯一只眼。
 
+## RIN-LIVE-11 · 棋局
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-11-v1-e2b62cc5f9.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-11-v1-e2b62cc5f9.png" width="380" alt="RIN-LIVE-11 棋局真人风全身造型"></a>
+
+- **动作**：立在棋桌前抱臂，目光压低，正在盘算下一步。动作参考：PoseAtlas `upper80v2_P041`（斜角）。
+- **穿搭**：烟蓝不对称西服套装。衣装灵感：PoseAtlas `WIN-0235`；按真实布料重做。
+- **表情**：笃定抿嘴。
+
 ## RIN-LIVE-12 · 雪站
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-12-v1-6606028fec.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-12-v1-6606028fec.png" width="380" alt="RIN-LIVE-12 雪站真人风全身造型"></a>
@@ -92,6 +100,14 @@
 - **穿搭**：奶白短羽绒、酒红围巾和长裙、绒边雪地靴。衣装灵感：PoseAtlas `WIN-0046`；按真实布料重做。
 - **表情**：困得眼皮沉。
 
+## RIN-LIVE-13 · 陶艺室
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-13-v1-9ebd82e70d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-13-v1-9ebd82e70d.png" width="380" alt="RIN-LIVE-13 陶艺室真人风全身造型"></a>
+
+- **动作**：单膝跪，一脚踏地，掌心托陶器，手肘支在抬起的腿上。动作参考：PoseAtlas `full_sexy_P035`（斜角）。
+- **穿搭**：原麻围裙与鼠尾草衬衫。衣装灵感：PoseAtlas `AUT-0071`；按真实布料重做。
+- **表情**：怕碰坏的屏息。
+
 ## RIN-LIVE-14 · 凌晨广播
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-14-v1-85a9141a4b.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-14-v1-85a9141a4b.png" width="380" alt="RIN-LIVE-14 凌晨广播真人风全身造型"></a>
@@ -99,6 +115,22 @@
 - **动作**：食指轻抵唇提示安静，另一手在胸前按住耳机线。动作参考：PoseAtlas `upper80v2_P060`（斜角）。
 - **穿搭**：黑亮舞台马甲与金属腰封。衣装灵感：PoseAtlas `AUT-0175`；按真实布料重做。
 - **表情**：半闭眼的陶醉。
+
+## RIN-LIVE-15 · 邮局台阶
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-15-v1-9e59c71488.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-15-v1-9e59c71488.png" width="380" alt="RIN-LIVE-15 邮局台阶真人风全身造型"></a>
+
+- **动作**：前倾以手背轻托腮，另一手把信压在邮筒沿上。动作参考：PoseAtlas `upper80v2_P048`（斜角）。
+- **穿搭**：朱砂短夹克与天青工字裙。衣装灵感：PoseAtlas `SPR-0005`；按真实布料重做。
+- **表情**：一点不舍。
+
+## RIN-LIVE-16 · 露台修枝
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-16-v1-7a669869e7.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-16-v1-7a669869e7.png" width="380" alt="RIN-LIVE-16 露台修枝真人风全身造型"></a>
+
+- **动作**：单膝弯曲降低重心，转肩单臂上伸去够枝条。动作参考：PoseAtlas `full_sexy_P039`（斜角）。
+- **穿搭**：靛蓝围裙裙与叶绿色长袜。衣装灵感：PoseAtlas `AUT-0008`；按真实布料重做。
+- **表情**：小幅吐气的吃力。
 
 ## RIN-LIVE-17 · 雨伞试验
 
@@ -196,6 +228,54 @@
 - **穿搭**：深紫法式裤装和橙绒领结。衣装灵感：PoseAtlas `SUM-0096`；按真实布料重做。
 - **表情**：眉毛内端扬起的恳求。
 
+## RIN-LIVE-29 · 漫天的虫鸣
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-29-v1-9c4c9f9993.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-29-v1-9c4c9f9993.png" width="380" alt="RIN-LIVE-29 漫天的虫鸣真人风全身造型"></a>
+
+- **动作**：仰卧双膝弯起，一臂过头靠在露营垫边，另一臂贴身。动作参考：PoseAtlas `full_sexy_P059`（斜角）。
+- **穿搭**：青柠针织T与炭黑露营长裤。衣装灵感：PoseAtlas `AUT-0017`；按真实布料重做。
+- **表情**：深呼吸闭眼平静。
+
+## RIN-LIVE-30 · 完赛余温
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-30-v1-ebaac28743.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-30-v1-ebaac28743.png" width="380" alt="RIN-LIVE-30 完赛余温真人风全身造型"></a>
+
+- **动作**：道边坐下，一膝屈起，双手撑地，停下来歇息。动作参考：PoseAtlas `full_sexy_P028`（斜角）。
+- **穿搭**：朱红跑步背心与长运动打底。衣装灵感：PoseAtlas `WIN-0232`；按真实布料重做。
+- **表情**：卸力时眉眼舒展。
+
+## RIN-LIVE-31 · 船柜找灯
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-31-v1-e3f8748257.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-31-v1-e3f8748257.png" width="380" alt="RIN-LIVE-31 船柜找灯真人风全身造型"></a>
+
+- **动作**：沿柜边侧卧，上方手臂伸过头从低柜托出一盏小灯。动作参考：PoseAtlas `full_sexy_P052`（斜角）。
+- **穿搭**：海军衬衣、马甲、象牙色水手直筒裤。衣装灵感：PoseAtlas `SPR-0225`；按真实布料重做。
+- **表情**：终于找到了的笑。
+
+## RIN-LIVE-32 · 暖棚角落
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-32-v1-7b42fc7724.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-32-v1-7b42fc7724.png" width="380" alt="RIN-LIVE-32 暖棚角落真人风全身造型"></a>
+
+- **动作**：跨过花箱前抬膝，一手轻扶膝侧、另一手扶窗框。动作参考：PoseAtlas `full_sexy_P005`（斜角）。
+- **穿搭**：紫灰长袖连衣裙搭高筒作业靴。衣装灵感：PoseAtlas `SUM-0086`；按真实布料重做。
+- **表情**：担心脚会挂住。
+
+## RIN-LIVE-33 · 排练入口
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-33-v1-fdc596fc6d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-33-v1-fdc596fc6d.png" width="380" alt="RIN-LIVE-33 排练入口真人风全身造型"></a>
+
+- **动作**：双手背在身后交握，上身探进门里，脚还在门外。动作参考：PoseAtlas `upper80v2_P038`（斜角）。
+- **穿搭**：银扣黑旗袍式中长外套与白靴。衣装灵感：PoseAtlas `WIN-0223`；按真实布料重做。
+- **表情**：带一点恶作剧的笑。
+
+## RIN-LIVE-34 · 书脊
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-34-v1-279b8c879d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-34-v1-279b8c879d.png" width="380" alt="RIN-LIVE-34 书脊真人风全身造型"></a>
+
+- **动作**：一侧肩下沉并往书柜斜前倾，顺手抽出一本书。动作参考：PoseAtlas `upper80v2_P043`（斜角）。
+- **穿搭**：酒红提花背心和燕麦百褶长裤。衣装灵感：PoseAtlas `WIN-0081`；按真实布料重做。
+- **表情**：认真不服输。
+
 ## RIN-LIVE-35 · 晚潮
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-35-v1-4d7fadd64b.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-35-v1-4d7fadd64b.png" width="380" alt="RIN-LIVE-35 晚潮真人风全身造型"></a>
@@ -244,6 +324,14 @@
 - **穿搭**：玫红缎面衬衣和黑燕尾裙裤。衣装灵感：PoseAtlas `SUM-0066`；按真实布料重做。
 - **表情**：若有所思的平脸。
 
+## RIN-LIVE-41 · 修一盏路灯
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-41-v1-c609e69e99.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-41-v1-c609e69e99.png" width="380" alt="RIN-LIVE-41 修一盏路灯真人风全身造型"></a>
+
+- **动作**：两臂抬高呈圆弧，伸手转动头上小灯的把手。动作参考：PoseAtlas `upper80v2_P002`（斜角）。
+- **穿搭**：蜜色厚帆布连身裤和蓝胶靴。衣装灵感：PoseAtlas `SPR-0069`；按真实布料重做。
+- **表情**：抿嘴用力。
+
 ## RIN-LIVE-42 · 水面倒映
 
 <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-42-v1-8a3e90893c.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-42-v1-8a3e90893c.png" width="380" alt="RIN-LIVE-42 水面倒映真人风全身造型"></a>
@@ -251,6 +339,22 @@
 - **动作**：蹲在池边、一侧手肘撑膝托腮，另一手伸向水面。动作参考：PoseAtlas `upper80v2_P040`（斜角）。
 - **穿搭**：象牙镂花上衣叠水绿宽松九分裤。衣装灵感：PoseAtlas `SPR-0145`；按真实布料重做。
 - **表情**：温柔凝视。
+
+## RIN-LIVE-43 · 买错了票
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-43-v1-eb9729c5d0.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-43-v1-eb9729c5d0.png" width="380" alt="RIN-LIVE-43 买错了票真人风全身造型"></a>
+
+- **动作**：买错票后双掌贴脸，站姿微缩肩，露出为难的笑。动作参考：PoseAtlas `upper80v2_P013`（斜角）。
+- **穿搭**：果酱红格马甲和暖灰吊带裤。衣装灵感：PoseAtlas `AUT-0257`；按真实布料重做。
+- **表情**：尴尬偏嘴。
+
+## RIN-LIVE-44 · 耍一段彩带
+
+<a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-44-v1-e0f275e219.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-44-v1-e0f275e219.png" width="380" alt="RIN-LIVE-44 耍一段彩带真人风全身造型"></a>
+
+- **动作**：借单腿受力与伸展方向改为低抬腿，另一臂甩出练习彩带。动作参考：PoseAtlas `full_sexy_P008`（斜角）。
+- **穿搭**：黑蓝练功服和银腰细带。衣装灵感：PoseAtlas `SPR-0200`；按真实布料重做。
+- **表情**：眼神锐利。
 
 ## RIN-LIVE-45 · 港口摇铃
 
