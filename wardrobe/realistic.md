@@ -4,7 +4,7 @@
 
 虚构成年角色 RIN 的真人风版本，不是实际人物。动作取自 PoseAtlas 的其他系列，不采用 full_single；衣装按真实可穿的材质和版型制作。点击图片查看图床原图。
 
-**续集分册**：[续集 051–075](realistic-051-075.md) · [续集 076–100](realistic-076-100.md) · [续集 101–125](realistic-101-125.md) · [续集 126–150](realistic-126-150.md) · [续集 151–175](realistic-151-175.md) · [续集 176–200](realistic-176-200.md) · [续集 201–225](realistic-201-225.md) · [续集 226–250](realistic-226-250.md) · [续集 251–275](realistic-251-275.md) · [续集 276–300](realistic-276-300.md) · [续集 301–325](realistic-301-325.md) · [续集 326–350](realistic-326-350.md) · [续集 351–375](realistic-351-375.md)
+**续集分册**：[续集 051–075](realistic-051-075.md) · [续集 076–100](realistic-076-100.md) · [续集 101–125](realistic-101-125.md) · [续集 126–150](realistic-126-150.md) · [续集 151–175](realistic-151-175.md) · [续集 176–200](realistic-176-200.md) · [续集 201–225](realistic-201-225.md) · [续集 226–250](realistic-226-250.md) · [续集 251–275](realistic-251-275.md) · [续集 276–300](realistic-276-300.md) · [续集 301–325](realistic-301-325.md) · [续集 326–350](realistic-326-350.md) · [续集 351–375](realistic-351-375.md) · [续集 376–400](realistic-376-400.md)
 
 ## RIN-LIVE-01 · 雨后回眸
 
