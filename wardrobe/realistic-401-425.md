@@ -1,0 +1,18 @@
+# 真人风 RIN · 401–425
+
+[返回首页](../README.md#真人风-rin) · [真人风总目录](realistic.md)
+
+虚构成年角色的全身写实造型。点击照片查看图床原图。
+
+| 造型 | 特征 | 归档 |
+| --- | --- | --- |
+| RIN-LIVE-401 · 木棚边·抬头小事 | 两手搭出半遮挡，从指缝里探看即将驶远的车；银灰褶裥裙、莓紫短西装、深梅色小猫跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；闭眼小幅吸气。动作 `upper80v2_P025`（斜角），衣装 `SUM-0223`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-401-v1-2bde99304f.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-401-v1-2bde99304f.png" width="150" alt="木棚边·抬头小事 真人风全身预览"></a> |
+| RIN-LIVE-402 · 藤花台·倒数一刻 | 一侧肩下沉并往书柜斜前倾，顺手抽出一本书；黑色鱼尾中裙、青瓷色软衬衣、炭灰尖头细高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；收唇、放松眉心。动作 `upper80v2_P043`（斜角），衣装 `SUM-0224`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-402-v1-e048665cfa.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-402-v1-e048665cfa.png" width="150" alt="藤花台·倒数一刻 真人风全身预览"></a> |
+| RIN-LIVE-403 · 涂白座椅·第一束光 | 蹲在池边、一侧手肘撑膝托腮，另一手伸向水面；浅豆绿色亚麻长裙、奶白立领衫、橄榄绿编带坡跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；眼里带笑，嘴唇轻合。动作 `upper80v2_P040`（斜角），衣装 `SUM-0208`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-403-v1-f6e0cd3e88.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-403-v1-f6e0cd3e88.png" width="150" alt="涂白座椅·第一束光 真人风全身预览"></a> |
+| RIN-LIVE-404 · 芦叶桥·缓一步 | 伸展后在下巴两侧比双 V，前脚跨出，肩膀自然放松；可可色中长皮裙、浅灰高领针织衫、深咖细跟短靴；保持裙摆轮廓和鞋跟清楚，场景与材质自然；目光放远，眉头松开。动作 `upper80v2_P004`（斜角），衣装 `SUM-0233`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-404-v1-ef62394353.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-404-v1-ef62394353.png" width="150" alt="芦叶桥·缓一步 真人风全身预览"></a> |
+| RIN-LIVE-405 · 鱼篓斜边·留下的回声 | 拉长袖口，双手拢在嘴边捂热，咖啡杯放在桌上；茶褐主调、棉麻和凉感针织；微皱眉，稍显不解。动作 `upper80v2_P015`（斜角），衣装 `SUM-0011`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-405-v1-3b94d693c1.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-405-v1-3b94d693c1.png" width="150" alt="鱼篓斜边·留下的回声 真人风全身预览"></a> |
+| RIN-LIVE-421 · 木棚边·轻声回答 | 仰卧双膝弯起，一臂过头靠在露营垫边，另一臂贴身；米白花瓣边中裙、靛青罩衫、烟棕方头玛丽珍高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；刚笑过，嘴唇合上，眼睛还弯着。动作 `full_sexy_P059`（斜角），衣装 `SUM-0010`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-421-v1-2c98e6d0c3.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-421-v1-2c98e6d0c3.png" width="150" alt="木棚边·轻声回答 真人风全身预览"></a> |
+| RIN-LIVE-422 · 藤花台·太阳还没下 | 骨盆轻微侧移，脚步拉开，迎着风试探风筝线的力道；灰绿长百褶裙、米白衬衫、暗红色尖头后空高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；眼神警醒，微抬下巴。动作 `full_sexy_P001`（斜角），衣装 `SUM-0254`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-422-v1-ff6acdfb22.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-422-v1-ff6acdfb22.png" width="150" alt="藤花台·太阳还没下 真人风全身预览"></a> |
+| RIN-LIVE-423 · 涂白座椅·放下手边 | 敲过铃后举手朝同伴比个倒 V，后脚脚跟抬起；暮紫修身及膝连衣裙、低饱和浅灰开衫、银色粗跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；微嘟嘴，显得犹豫。动作 `upper80v2_P005`（斜角），衣装 `SUM-0012`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-423-v1-4a8f277e39.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-423-v1-4a8f277e39.png" width="150" alt="涂白座椅·放下手边 真人风全身预览"></a> |
+| RIN-LIVE-424 · 芦叶桥·下一秒 | 侧坐时双手短暂托脸，惊讶地抬起下巴；海军蓝前片交叠裙、沙色针织衫、栗棕锥形高跟鞋；保持裙摆轮廓和鞋跟清楚，场景与材质自然；嘴角稍挑，像在开玩笑。动作 `upper80v2_P020`（斜角），衣装 `SUM-0013`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-424-v1-cfb7313597.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-424-v1-cfb7313597.png" width="150" alt="芦叶桥·下一秒 真人风全身预览"></a> |
+| RIN-LIVE-425 · 鱼篓斜边·踏过新印 | 一手对镜比小小的心，另一手轻扶胸口，灯笼挂在旁边；赭红主调、棉麻和凉感针织；眉尾扬起，眼神清亮。动作 `upper80v2_P024`（斜角），衣装 `SUM-0015`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-425-v1-ed06534536.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-425-v1-ed06534536.png" width="150" alt="鱼篓斜边·踏过新印 真人风全身预览"></a> |
