@@ -1,0 +1,18 @@
+# 真人风 RIN · 451–475
+
+[返回首页](../README.md#真人风-rin) · [真人风总目录](realistic.md)
+
+虚构成年角色的全身写实造型。点击照片查看图床原图。
+
+| 造型 | 特征 | 归档 |
+| --- | --- | --- |
+| RIN-LIVE-451 · 台阶下·窗外的温度 | 沿柜边侧卧，上方手臂伸过头从低柜托出一盏小灯；砖红针织裙、雾蓝短夹克、红棕复古酒杯跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；垂眼抿嘴，像在思考。动作 `full_sexy_P052`（斜角），衣装 `AUT-0110`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-451-v1-66a9197eff.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-451-v1-66a9197eff.png" width="150" alt="台阶下·窗外的温度 真人风全身预览"></a> |
+| RIN-LIVE-452 · 玻璃转角·看不见的光 | 提袋在胸前，双手做爱心形状，微笑示意交换糖果；米白花瓣边中裙、靛青罩衫、烟棕方头玛丽珍高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；嘴角放平，神情笃定。动作 `upper80v2_P001`（斜角），衣装 `AUT-0077`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-452-v1-5790460a1d.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-452-v1-5790460a1d.png" width="150" alt="玻璃转角·看不见的光 真人风全身预览"></a> |
+| RIN-LIVE-453 · 水洼长巷·别急着走 | 收好相纸后在头边举指做俏皮兔耳，刚落地双膝微屈；灰绿长百褶裙、米白衬衫、暗红色尖头后空高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；左眉轻抬，带一点怀疑。动作 `upper80v2_P007`（斜角），衣装 `AUT-0111`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-453-v1-5c3bbc9cc2.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-453-v1-5c3bbc9cc2.png" width="150" alt="水洼长巷·别急着走 真人风全身预览"></a> |
+| RIN-LIVE-455 · 半掩木门·归程 | 立在棋桌前抱臂，目光压低，正在盘算下一步；灰青主调、斜纹布和厚羊毛；鼻翼收紧，显得专心。动作 `upper80v2_P041`（斜角），衣装 `AUT-0260`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-455-v1-bb59632eb6.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-455-v1-bb59632eb6.png" width="150" alt="半掩木门·归程 真人风全身预览"></a> |
+| RIN-LIVE-456 · 坡上栅栏·旗影 | 两手藏在背后，一手握钥匙，站到门前再望向旁边；海盐蓝高腰及膝百褶裙、乳白丝缎长袖衬衫、深蓝尖头细跟鞋；保持裙摆轮廓和鞋跟清楚，场景与材质自然；舒服得半闭眼。动作 `full_sexy_P013`（斜角），衣装 `AUT-0121`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-456-v1-b431119bb4.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-456-v1-b431119bb4.png" width="150" alt="坡上栅栏·旗影 真人风全身预览"></a> |
+| RIN-LIVE-457 · 人行小桥·偶然遇见 | 两手搭出半遮挡，从指缝里探看即将驶远的车；墨绿垂坠缎面中长裙、象牙短外套、裸色后空高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；抬眉、轻张嘴的惊喜。动作 `upper80v2_P025`（斜角），衣装 `AUT-0109`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-457-v1-10a159df1b.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-457-v1-10a159df1b.png" width="150" alt="人行小桥·偶然遇见 真人风全身预览"></a> |
+| RIN-LIVE-458 · 小便利铺门口·趁没人 | 一侧肩下沉并往书柜斜前倾，顺手抽出一本书；灰紫羊毛格纹 A 字裙、细针织上衣、酒红玛丽珍粗跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；轻咬嘴唇的期待。动作 `upper80v2_P043`（斜角），衣装 `AUT-0123`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-458-v1-b878883cd2.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-458-v1-b878883cd2.png" width="150" alt="小便利铺门口·趁没人 真人风全身预览"></a> |
+| RIN-LIVE-459 · 天台水槽·物件有声 | 蹲在池边、一侧手肘撑膝托腮，另一手伸向水面；烟蓝不对称开衩长裙、简洁领衫、银灰尖头中高跟；保持裙摆轮廓和鞋跟清楚，场景与材质自然；肩松下来、眼角放软。动作 `upper80v2_P040`（斜角），衣装 `AUT-0115`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-459-v1-6e5eb4d3ea.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-459-v1-6e5eb4d3ea.png" width="150" alt="天台水槽·物件有声 真人风全身预览"></a> |
+| RIN-LIVE-460 · 楼梯高层·坐稳 | 伸展后在下巴两侧比双 V，前脚跨出，肩膀自然放松；暖杏裹身连衣裙、窄皮带、巧克力色方头粗跟鞋；保持裙摆轮廓和鞋跟清楚，场景与材质自然；抿嘴憋笑。动作 `upper80v2_P004`（斜角），衣装 `AUT-0129`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-460-v1-bb50542920.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-460-v1-bb50542920.png" width="150" alt="楼梯高层·坐稳 真人风全身预览"></a> |
+| RIN-LIVE-461 · 台阶下·薄雾过境 | 拉长袖口，双手拢在嘴边捂热，咖啡杯放在桌上；酒红绒面直筒裙、米白柔棉衬衫、黑色踝带高跟鞋；保持裙摆轮廓和鞋跟清楚，场景与材质自然；轻轻眯起一只眼。动作 `upper80v2_P015`（斜角），衣装 `AUT-0122`。 | <a href="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-461-v1-905a0fb85e.png"><img src="https://img.9444444.xyz/file/rin/wardrobe-live/rin-live-461-v1-905a0fb85e.png" width="150" alt="台阶下·薄雾过境 真人风全身预览"></a> |
